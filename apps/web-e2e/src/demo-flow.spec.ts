@@ -58,7 +58,7 @@ test.describe('demo flow', () => {
     await page.getByLabel('Năm tài chính', { exact: true }).selectOption('2024');
     await page.getByRole('button', { name: 'Sàng lọc', exact: true }).click();
     await expect(page).toHaveURL(/nam=2024&dk=NET_MARGIN~ge~10/);
-    await expect(page.getByRole('heading', { name: /2\/3 doanh nghiệp đạt/ })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /7\/10 doanh nghiệp đạt/ })).toBeVisible();
     const pass = page.locator('.outcome-group').nth(0);
     const fail = page.locator('.outcome-group').nth(2);
     await expect(pass).toContainText('FPT');
@@ -68,7 +68,7 @@ test.describe('demo flow', () => {
 
     // The executed query is in the URL: a reload reproduces the same result.
     await page.reload();
-    await expect(page.getByRole('heading', { name: /2\/3 doanh nghiệp đạt/ })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /7\/10 doanh nghiệp đạt/ })).toBeVisible();
   });
 
   test('import monitoring shows real batches without errors', async ({ page }) => {
@@ -160,7 +160,7 @@ test.describe('prices and valuation', () => {
     await page.getByRole('button', { name: 'Sàng lọc', exact: true }).click();
     await expect(page).toHaveURL(/ngay=2025-06-30&dk=ROE~ge~15(;|%3B)PE~le~15(;|%3B)RETURN_1Y~gt~0/);
     await expect(page.getByRole('heading', { name: /Kết quả ngày 30\/06\/2025 \(BCTC năm 2024\)/ })).toBeVisible();
-    await expect(page.locator('#result-title')).toContainText('/3 doanh nghiệp đạt');
+    await expect(page.locator('#result-title')).toContainText('/10 doanh nghiệp đạt');
     await expect(page.locator('.outcome-group thead').first()).toContainText('Định giá');
     await page.reload();
     await expect(page.getByRole('heading', { name: /Kết quả ngày 30\/06\/2025/ })).toBeVisible();

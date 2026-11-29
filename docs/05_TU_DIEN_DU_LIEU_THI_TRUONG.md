@@ -84,14 +84,17 @@ PK: `share_count_id`. UNIQUE: `security_id, batch_id, effective_date`.
 | shares_outstanding | NUMBER(19) | NO | — | Số cổ phiếu đang lưu hành |
 | batch_id | NUMBER(19) | NO | — | — |
 | artifact_id | NUMBER(19) | NO | — | — |
-| reconciliation_status | VARCHAR2(12 CHAR) | NO | — | MATCHED_BS: số cuối năm = vốn cổ phần ÷ mệnh giá (đã kiểm khi nhập) |
+| reconciliation_status | VARCHAR2(12 CHAR) | NO | — | MATCHED_BS: số cuối năm = vốn cổ phần ÷ mệnh giá (đã kiểm khi nhập); CORRECTED_BS: số nhà cung cấp lệch, đã thay bằng số suy ra từ BCĐKT kiểm toán |
+| provider_shares | NUMBER(19) | YES | — | Số của nhà cung cấp khi bị hiệu chỉnh (NULL nếu không hiệu chỉnh) |
+| correction_reason | VARCHAR2(1000 CHAR) | YES | — | Lý do và bằng chứng hiệu chỉnh số cổ phiếu cuối năm |
 
 - FK `security_id` → `securities`.
 - FK `batch_id` → `etl_batches`.
 - FK `artifact_id` → `source_artifacts`.
 - CHECK `shares_outstanding > 0`.
 - CHECK `effective_date = TRUNC(effective_date)`.
-- CHECK `reconciliation_status IN ('MATCHED_BS','NOT_YEAR_END','UNCHECKED')`.
+- CHECK `reconciliation_status IN ('MATCHED_BS','CORRECTED_BS','NOT_YEAR_END','UNCHECKED')`.
+- CHECK `(reconciliation_status <> 'CORRECTED_BS' AND provider_shares IS NULL AND correction_reason IS NULL) OR (reconciliation_status = 'CORRECTED_BS' AND provider_shares > 0 AND provider_shares <> shares_outstanding AND correction_reason IS NOT NULL)`.
 - Index `share_counts_ix2 (batch_id)`.
 - Index `share_counts_ix3 (artifact_id)`.
 - Index `share_counts_pk (share_count_id)`.

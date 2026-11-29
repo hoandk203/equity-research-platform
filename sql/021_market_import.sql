@@ -32,7 +32,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_market_import AS
   TYPE t_prices IS TABLE OF t_price;
   TYPE t_share IS RECORD (
     staging_id NUMBER, row_no NUMBER, artifact_id NUMBER, symbol VARCHAR2(40), d_text VARCHAR2(40),
-    shares VARCHAR2(40), sha VARCHAR2(100), bs_check VARCHAR2(40));
+    shares VARCHAR2(40), sha VARCHAR2(100), bs_check VARCHAR2(40), prov VARCHAR2(40), reason VARCHAR2(1000));
   TYPE t_shares IS TABLE OF t_share;
   TYPE t_cap IS RECORD (
     staging_id NUMBER, row_no NUMBER, artifact_id NUMBER, symbol VARCHAR2(40), y_text VARCHAR2(40),
@@ -312,14 +312,15 @@ CREATE OR REPLACE PACKAGE BODY pkg_market_import AS
   -- ---------------------------------------------------------------- SHARES
   FUNCTION share_group(p_batch NUMBER, p_symbol VARCHAR2) RETURN VARCHAR2 IS
     r t_shares; v_security NUMBER; v_company NUMBER; v_artifact NUMBER; v_prev DATE; v_existing NUMBER; v_same NUMBER;
-    d t_dates; n t_num; st DBMS_SQL.VARCHAR2_TABLE; v_cap NUMBER; v_treasury NUMBER;
+    d t_dates; n t_num; pv t_num; st DBMS_SQL.VARCHAR2_TABLE; v_cap NUMBER; v_treasury NUMBER;
   BEGIN
-    SELECT s.staging_id, s.row_no, s.artifact_id, j.symbol, j.d_text, j.shares, j.sha, j.bs_check
+    SELECT s.staging_id, s.row_no, s.artifact_id, j.symbol, j.d_text, j.shares, j.sha, j.bs_check, j.prov, j.reason
       BULK COLLECT INTO r
       FROM staging_market_rows s,
            JSON_TABLE(s.payload, '$' COLUMNS (symbol VARCHAR2(40) PATH '$.symbol', d_text VARCHAR2(40) PATH '$.effective_date',
              shares VARCHAR2(40) PATH '$.shares_outstanding', sha VARCHAR2(100) PATH '$.artifact_sha256',
-             bs_check VARCHAR2(40) PATH '$.bs_check')) j
+             bs_check VARCHAR2(40) PATH '$.bs_check', prov VARCHAR2(40) PATH '$.correction.provider_value',
+             reason VARCHAR2(1000) PATH '$.correction.reason')) j
      WHERE s.batch_id = p_batch AND s.source_symbol = p_symbol ORDER BY j.d_text, s.row_no;
     v_security := security_of(p_symbol);
     SELECT company_id INTO v_company FROM securities WHERE security_id = v_security;
@@ -336,15 +337,27 @@ CREATE OR REPLACE PACKAGE BODY pkg_market_import AS
       v_prev := d(i);
       n(i) := int(r(i).shares, 'shares_outstanding');
       IF n(i) <= 0 THEN raise_application_error(-20512, 'Shares outstanding must be positive'); END IF;
+      -- A provider count may be replaced only at year end, only by share capital / par of the reviewed
+      -- balance sheet, and only with the provider value and a reason kept (share_counts_c4).
+      pv(i) := NULL;
+      IF r(i).prov IS NOT NULL THEN
+        pv(i) := int(r(i).prov, 'correction.provider_value');
+        IF TO_CHAR(d(i), 'MM-DD') <> '12-31' OR pv(i) <= 0 OR pv(i) = n(i) OR r(i).reason IS NULL THEN
+          raise_application_error(-20537, 'Share-count correction is only allowed at year end, with a reason and a different provider value');
+        END IF;
+      END IF;
       -- Year-end counts are reconciled here against the reviewed balance sheet (capital_facts).
       st(i) := 'NOT_YEAR_END';
       IF TO_CHAR(d(i), 'MM-DD') = '12-31' THEN
         SELECT MAX(CASE WHEN item_code = 'share_capital' THEN value_vnd END), MAX(CASE WHEN item_code = 'treasury_shares' THEN value_vnd END)
           INTO v_cap, v_treasury FROM capital_facts WHERE company_id = v_company AND fiscal_year = EXTRACT(YEAR FROM d(i));
         IF v_cap IS NULL OR v_treasury IS NULL OR v_treasury <> 0 OR MOD(v_cap, 10000) <> 0 THEN
+          IF pv(i) IS NOT NULL THEN
+            raise_application_error(-20537, 'Share-count correction needs a reviewed balance sheet without treasury shares on ' || r(i).d_text);
+          END IF;
           st(i) := 'UNCHECKED';
         ELSIF v_cap / 10000 = n(i) THEN
-          st(i) := 'MATCHED_BS';
+          st(i) := CASE WHEN pv(i) IS NULL THEN 'MATCHED_BS' ELSE 'CORRECTED_BS' END;
         ELSE
           raise_application_error(-20516, 'Year-end shares ' || n(i) || ' differ from share capital / par ' || (v_cap / 10000) || ' on ' || r(i).d_text);
         END IF;
@@ -367,9 +380,11 @@ CREATE OR REPLACE PACKAGE BODY pkg_market_import AS
       IF reactivate(v_security, 'SHARES', v_existing) THEN RETURN 'REACTIVATED'; END IF;
       RETURN 'SKIPPED';
     END IF;
-    FORALL i IN 1 .. r.COUNT
-      INSERT INTO share_counts(security_id, effective_date, shares_outstanding, batch_id, artifact_id, reconciliation_status)
-      VALUES (v_security, d(i), n(i), p_batch, v_artifact, st(i));
+    FOR i IN 1 .. r.COUNT LOOP
+      INSERT INTO share_counts(security_id, effective_date, shares_outstanding, batch_id, artifact_id, reconciliation_status,
+                               provider_shares, correction_reason)
+      VALUES (v_security, d(i), n(i), p_batch, v_artifact, st(i), pv(i), CASE WHEN pv(i) IS NOT NULL THEN r(i).reason END);
+    END LOOP;
     move_head(v_security, 'SHARES', p_batch);
     RETURN 'IMPORTED';
   END;

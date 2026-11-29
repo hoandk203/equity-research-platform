@@ -1,7 +1,11 @@
 symbol,trading_date,field,provider_value,accepted_value,reason,evidence
-FPT,2025-07-18,close,126.03,126,VNDirect close 126.03 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=126; SSI adjusted close=97.24 rescaled x1.29571 = 125.994
-FPT,2025-07-18,adj_close,97.266,97.243,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.29572,CafeF close=126; SSI adjusted close=97.24 rescaled x1.29571 = 125.994
-VNM,2025-05-13,close,56.5,58.5,VNDirect close 56.5 disagrees with CafeF and SSI,CafeF close=58.5; SSI adjusted close=52.26 rescaled x1.11951 = 58.506
-VNM,2025-05-13,adj_close,50.408,52.192,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.12086,CafeF close=58.5; SSI adjusted close=52.26 rescaled x1.11951 = 58.506
-VNM,2025-10-15,close,63.65,63.6,VNDirect close 63.65 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=63.6; SSI adjusted close=58.82 rescaled x1.08123 = 63.598
-VNM,2025-10-15,adj_close,58.871,58.825,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.08117,CafeF close=63.6; SSI adjusted close=58.82 rescaled x1.08123 = 63.598
+FPT,2025-07-18,close,126.03,126,VNDirect close 126.03 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=126; SSI adjusted close=95.06 rescaled x1.32556 = 126.008
+FPT,2025-07-18,adj_close,95.078,95.055,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.32555,CafeF close=126; SSI adjusted close=95.06 rescaled x1.32556 = 126.008
+VNM,2025-05-13,close,56.5,58.5,VNDirect close 56.5 disagrees with CafeF and SSI,CafeF close=58.5; SSI adjusted close=50 rescaled x1.16999 = 58.499
+VNM,2025-05-13,adj_close,48.23,49.938,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.17146,CafeF close=58.5; SSI adjusted close=50 rescaled x1.16999 = 58.499
+VNM,2025-10-15,close,63.65,63.6,VNDirect close 63.65 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=63.6; SSI adjusted close=56.28 rescaled x1.13003 = 63.598
+VNM,2025-10-15,adj_close,56.328,56.284,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.12998,CafeF close=63.6; SSI adjusted close=56.28 rescaled x1.13003 = 63.598
+REE,2025-06-10,close,76.47,76.5,VNDirect close 76.47 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=76.5; SSI adjusted close=56.93 rescaled x1.34375 = 76.500
+REE,2025-06-10,adj_close,56.907,56.929,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.34377,CafeF close=76.5; SSI adjusted close=56.93 rescaled x1.34375 = 76.500
+GAS,2025-08-27,close,68.95,68.9,VNDirect close 68.95 disagrees with CafeF and SSI and is not a valid HOSE tick,CafeF close=68.9; SSI adjusted close=63.03 rescaled x1.09319 = 68.904
+GAS,2025-08-27,adj_close,63.072,63.026,Recomputed from the corrected unadjusted close with VNDirect's adjustment factor 1.09320,CafeF close=68.9; SSI adjusted close=63.03 rescaled x1.09319 = 68.904

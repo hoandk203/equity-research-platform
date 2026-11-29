@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Re-runs the seed verification against an installed schema: counts + all 72 metric values,
-# then market data counts + 273 market/valuation reference values.
+# Re-runs the seed verification against an installed schema: counts + all 240 metric values,
+# then market data counts + 910 market/valuation reference values.
 #   ERP_OWNER=ERP_DESIGN_V1 bash db/verify.sh
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

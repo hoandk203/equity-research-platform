@@ -2,7 +2,7 @@
 
 Cơ sở dữ liệu báo cáo tài chính trên **Oracle AI Database 26ai**, kèm API **NestJS** và giao diện **Next.js** để xem báo cáo, truy vết chỉ số tài chính tới từng số liệu gốc, sàng lọc và so sánh doanh nghiệp niêm yết Việt Nam.
 
-Dữ liệu mẫu: FPT, HPG, VNM, báo cáo tài chính hợp nhất năm 2022–2025. Tổng cộng 132 số liệu đã đối chiếu với báo cáo kiểm toán (9 số được hiệu chỉnh theo PDF kiểm toán) và 8 chỉ số cho các năm 2023–2025. Giá ngày 2022–2025 (2.991 phiên, giá gốc và điều chỉnh) đối chiếu 3 nguồn, số cổ phiếu lưu hành và lợi ích cổ đông không kiểm soát cho định giá P/E, P/B, vốn hóa.
+Dữ liệu mẫu: 10 doanh nghiệp FPT, HPG, VNM, MWG, PNJ, REE, GAS, DGC, VHC, GMD; báo cáo tài chính hợp nhất năm 2022–2025. Tổng cộng 440 số liệu đã đối chiếu với báo cáo kiểm toán (14 số được hiệu chỉnh theo PDF kiểm toán) và 8 chỉ số cho các năm 2023–2025 (240 giá trị). Giá ngày 2022–2025 (9.970 phiên, giá gốc và điều chỉnh) đối chiếu 3 nguồn, số cổ phiếu lưu hành (số cuối năm đối chiếu với bảng cân đối kiểm toán) và lợi ích cổ đông không kiểm soát cho định giá P/E, P/B, vốn hóa.
 
 ## Tính năng
 
@@ -85,7 +85,7 @@ docker compose up -d --build
 docker compose logs -f oracle      # chờ dòng "[db:install] done", rồi Ctrl+C
 ```
 
-Lần đầu mất khoảng 5–10 phút: build image API và web, khởi động Oracle, rồi cài schema, seed dữ liệu và tự kiểm tra (132 dòng báo cáo, 72 chỉ số, 2.991 phiên giá…). Trong lúc đó container `api` sẽ khởi động lại vài lần; điều này là bình thường, vì API chờ bộ cài ghi xong mật khẩu.
+Lần đầu mất khoảng 5–10 phút: build image API và web, khởi động Oracle, rồi cài schema, seed dữ liệu và tự kiểm tra (440 dòng báo cáo, 240 chỉ số, 9.970 phiên giá…). Trong lúc đó container `api` sẽ khởi động lại vài lần; điều này là bình thường, vì API chờ bộ cài ghi xong mật khẩu.
 
 Sau đó mở:
 - Giao diện: http://localhost:3000
@@ -209,7 +209,8 @@ Lỗi có định dạng thống nhất `{"error": {"code", "message", "requestI
 
 - Phân tích **hồi cứu**: ngày công bố của từng báo cáo chưa được xác minh.
 - Định giá dùng quy tắc hồi cứu: BCTC năm N áp dụng từ 01/04 năm N+1. Giá điều chỉnh là ảnh chụp của nguồn tại ngày tải (08/11/2026). Số cổ phiếu lấy theo số cuối quý.
-- Dữ liệu mẫu gồm 3 doanh nghiệp. Việc đối chiếu được thực hiện bằng quy trình tự động so với PDF kiểm toán, không phải ý kiến kiểm toán độc lập.
+- Dữ liệu mẫu gồm 10 doanh nghiệp. Việc đối chiếu được thực hiện bằng quy trình tự động so với PDF kiểm toán (phần lớn là bản scan, số được chép từ ảnh trang), không phải ý kiến kiểm toán độc lập.
+- BCTC hợp nhất 2025 của DGC có ý kiến kiểm toán ngoại trừ (hàng tồn kho); số liệu vẫn là số đã kiểm toán, xem [docs/20](docs/20_MO_RONG_10_DOANH_NGHIEP.md) mục 7.
 
 ## Tài liệu
 

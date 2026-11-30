@@ -129,7 +129,7 @@ describe(`market data (${process.env['ORACLE_SCHEMA']})`, () => {
       conditions: [{ metric: 'ROE', op: '>=', value: 0.15 }, { metric: 'PE', op: '<=', value: 15 }, { metric: 'RETURN_1Y', op: '>', value: 0 }],
     }).expect(200)).body as ScreeningResponse;
     expect(res).toMatchObject({ date: '2025-06-29', year: 2024 });
-    expect(res.rows).toHaveLength(3);
+    expect(res.rows).toHaveLength(10);
     for (const row of res.rows) {
       expect(row).toMatchObject({ tradingDate: '2025-06-27', reportYear: 2024 });
       expect(row.conditions.map((c) => c.group)).toEqual(['FINANCIAL', 'VALUATION', 'MARKET']);
@@ -148,7 +148,7 @@ describe(`market data (${process.env['ORACLE_SCHEMA']})`, () => {
   it('marks valuation conditions UNKNOWN before any report or price is available', async () => {
     const res = (await request(http).post('/api/screening').send({ date: '2021-06-30', conditions: [{ metric: 'PE', op: '<=', value: 15 }] }).expect(200))
       .body as ScreeningResponse;
-    expect(res.rows.map((r) => r.overallStatus)).toEqual(['UNKNOWN', 'UNKNOWN', 'UNKNOWN']);
+    expect(res.rows.map((r) => r.overallStatus)).toEqual(Array(10).fill('UNKNOWN'));
     expect(res.rows[0].conditions[0].metricStatus).toBe('NO_PRICE');
   });
 

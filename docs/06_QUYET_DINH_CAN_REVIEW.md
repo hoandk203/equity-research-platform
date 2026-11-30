@@ -103,3 +103,15 @@ Chi tiết 22 quan sát và trang/hash nằm trong [issuer_reconciliation_v2.csv
 | ADR-37 | `pkg_screening.screen_at` thêm cạnh `screen` (giữ nguyên chữ ký cũ); tính trước các tập con bằng CTE `MATERIALIZE` | 600 công ty: 4,7 s → 0,23 s, cùng kết quả |
 
 Đã kiểm chứng: 20/20 ca CSDL thị trường, 273/273 giá trị tham chiếu độc lập, hồi quy 17 + 38 + 10 ca, API 38/38, Playwright 13/13, cài từ đầu. Nguồn: [docs/19](19_KET_QUA_GIA_VA_DINH_GIA.md).
+
+## Quyết định bổ sung: mở rộng lên 10 doanh nghiệp (29/11/2026)
+
+| ID | Quyết định đã áp dụng | Ảnh hưởng để review |
+|---|---|---|
+| ADR-38 | Thay ADR-29 và phạm vi 3 mã của ADR-32 theo yêu cầu người dùng ngày 29/11/2026: dữ liệu chính thức gồm 10 mã MVP, cùng chuẩn đối chiếu với báo cáo kiểm toán | 440 số liệu, 240 chỉ số, 9.970 phiên; 5 hiệu chỉnh tài chính mới |
+| ADR-39 | Phạm vi của `pkg_etl_api` theo danh mục `securities` (HOSE) do chủ schema đăng ký, thay cho danh sách cố định (`sql/025`) | Thêm mã không cần sửa package; ETL vẫn không tự nới phạm vi; giữ mã lỗi −20301/02/03 |
+| ADR-40 | Số cổ phiếu cuối năm do BCĐKT kiểm toán quyết định: khi nhà cung cấp lệch (không có cổ phiếu quỹ), nhận vốn cổ phần ÷ mệnh giá, lưu số gốc + lý do, trạng thái `CORRECTED_BS` (`sql/026`, lỗi −20537) | 4 dòng (GAS 2023, GAS 2025, VHC 2024, REE 2025); chênh tối đa 0,002% |
+| ADR-41 | Giá điều chỉnh lệch CafeF được chấp nhận khi SSI khớp VNDirect trong ngưỡng (đa số 2/3 nguồn); giá gốc vẫn phải khớp từng trường | MWG 992, GMD 992, DGC 487 phiên; nếu SSI cũng lệch thì bộ dựng dừng |
+| ADR-42 | DGC 2025 có ý kiến kiểm toán ngoại trừ (không chứng kiến kiểm kê hàng tồn kho): giữ số đã kiểm toán, chỉ số VALID, công bố giới hạn trong docs/20; không mở quality issue (người dùng duyệt 30/11/2026) | DGC 2025 vẫn tham gia sàng lọc; người đọc cần lưu ý giới hạn về hàng tồn kho |
+
+Đã kiểm chứng: 39/39 phân quyền, 17/17 ứng dụng, 21/21 thị trường, 10/10 audit, API 38/38, Playwright 13/13, cài từ đầu 64 giây. Nguồn: [docs/20](20_MO_RONG_10_DOANH_NGHIEP.md).

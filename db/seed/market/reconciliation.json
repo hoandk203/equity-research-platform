@@ -1,5 +1,5 @@
 {
-  "raw_run_id": "20261108T024848Z",
+  "raw_run_id": "20261129T162458Z",
   "primary_source": "VNDIRECT finfo stock_prices (imported)",
   "second_source": "CAFEF price history (not imported)",
   "third_source": "SSI chart history: adjudicates every VNDirect/CafeF disagreement and confirms sessions missing from CafeF (not imported)",
@@ -26,7 +26,7 @@
           "field": "close",
           "primary": 88.3,
           "second": 88.4,
-          "implied": 88.30151932554199,
+          "implied": 88.30599683828405,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -44,7 +44,7 @@
           "field": "close",
           "primary": 88.8,
           "second": 90.9,
-          "implied": 88.80124862195518,
+          "implied": 88.79882786037392,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -62,7 +62,7 @@
           "field": "low",
           "primary": 108.4,
           "second": 108.7,
-          "implied": 108.401932466573,
+          "implied": 108.39956668651689,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -71,7 +71,7 @@
           "field": "close",
           "primary": 109.1,
           "second": 109,
-          "implied": 109.10287271024215,
+          "implied": 109.10103066421219,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -87,15 +87,16 @@
       "primary_corrected": [
         "2025-07-18 close 126.03 -> 126"
       ],
-      "adjusted_max_relative_diff": 0.023553862140630367,
+      "adjusted_max_relative_diff": 0.02356425118327463,
       "adjusted_over_tolerance_explained": [
         {
           "date": "2022-01-20",
-          "primary": 40.418,
-          "second": 41.37,
-          "relative": 0.023553862140630367
+          "primary": 39.509,
+          "second": 40.44,
+          "relative": 0.02356425118327463
         }
-      ]
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
     },
     {
       "symbol": "HPG",
@@ -180,7 +181,8 @@
           "second": 20.69,
           "relative": 0.006721075372059387
         }
-      ]
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
     },
     {
       "symbol": "VNM",
@@ -199,7 +201,7 @@
           "field": "close",
           "primary": 83.4,
           "second": 82.8,
-          "implied": 83.39638069225937,
+          "implied": 83.39016215403583,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -217,7 +219,7 @@
           "field": "high",
           "primary": 83.3,
           "second": 83.2,
-          "implied": 83.30656252661686,
+          "implied": 83.29553883155093,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -226,7 +228,7 @@
           "field": "close",
           "primary": 83,
           "second": 83.1,
-          "implied": 82.99537847982484,
+          "implied": 82.99742562929062,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -244,7 +246,7 @@
           "field": "low",
           "primary": 71.8,
           "second": 72,
-          "implied": 71.79753554399636,
+          "implied": 71.80542123632081,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -253,7 +255,7 @@
           "field": "close",
           "primary": 71.8,
           "second": 72.1,
-          "implied": 71.79753554399636,
+          "implied": 71.80542123632081,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -271,7 +273,7 @@
           "field": "open",
           "primary": 57.5,
           "second": 57.1,
-          "implied": 57.49527490308116,
+          "implied": 57.50775351893559,
           "decision": "KEEP_PRIMARY"
         },
         {
@@ -280,7 +282,7 @@
           "field": "open",
           "primary": 57.2,
           "second": 57.3,
-          "implied": 57.20544568880136,
+          "implied": 57.201460015085225,
           "decision": "KEEP_PRIMARY"
         }
       ],
@@ -288,27 +290,790 @@
         "2025-05-13 close 56.5 -> 58.5",
         "2025-10-15 close 63.65 -> 63.6"
       ],
-      "adjusted_max_relative_diff": 0.006688442992689482,
+      "adjusted_max_relative_diff": 0.006714027929055594,
       "adjusted_over_tolerance_explained": [
         {
           "date": "2022-01-19",
-          "primary": 64.29,
-          "second": 63.86,
-          "relative": 0.006688442992689482
+          "primary": 61.513,
+          "second": 61.1,
+          "relative": 0.006714027929055594
         },
         {
           "date": "2024-03-06",
-          "primary": 60.637,
-          "second": 60.97,
-          "relative": 0.005491696488942368
+          "primary": 58.017,
+          "second": 58.33,
+          "relative": 0.005394970439698627
         }
-      ]
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
+    },
+    {
+      "symbol": "MWG",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "MWG",
+          "trading_date": "2022-01-19",
+          "field": "close",
+          "primary": 133.5,
+          "second": 131.9,
+          "implied": 133.488673332249,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 954800,
+          "second": 792400,
+          "implied": 954800,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2022-01-20",
+          "field": "high",
+          "primary": 134,
+          "second": 133.5,
+          "implied": 134.0042402370151,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 134,
+          "second": 132.7,
+          "implied": 134.0042402370151,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 896900,
+          "second": 294400,
+          "implied": 896900,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2024-03-06",
+          "field": "low",
+          "primary": 48.3,
+          "second": 48.65,
+          "implied": 48.298737268717524,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 15082600,
+          "second": 10313000,
+          "implied": 15082600,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "MWG",
+          "trading_date": "2025-05-08",
+          "field": "high",
+          "primary": 60.3,
+          "second": 60.2,
+          "implied": 60.2990836446282,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [],
+      "adjusted_max_relative_diff": 0.07823913879277201,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-19",
+          "primary": 62.424,
+          "second": 57.54,
+          "relative": 0.07823913879277201
+        },
+        {
+          "date": "2022-01-20",
+          "primary": 62.658,
+          "second": 57.89,
+          "relative": 0.07609563024673625
+        },
+        {
+          "date": "2024-03-06",
+          "primary": 46.281,
+          "second": 42.77,
+          "relative": 0.07586266502452402
+        },
+        {
+          "date": "2025-05-08",
+          "primary": 57.762,
+          "second": 53.37,
+          "relative": 0.07603614833281401
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": {
+        "sessions": 992,
+        "first": "2022-01-04",
+        "last": "2025-12-31",
+        "primary_to_cafef_ratio": [
+          0.986735136698973,
+          1.08234109864826
+        ],
+        "rule": "VNDirect adjusted close kept: SSI adjusted close within tolerance; CafeF adjustment factor differs"
+      }
+    },
+    {
+      "symbol": "PNJ",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "PNJ",
+          "trading_date": "2022-01-19",
+          "field": "high",
+          "primary": 93.6,
+          "second": 93.3,
+          "implied": 93.60213042165825,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2022-01-19",
+          "field": "close",
+          "primary": 93.6,
+          "second": 92.3,
+          "implied": 93.60213042165825,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 335700,
+          "second": 264900,
+          "implied": 335700,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 94.4,
+          "second": 94,
+          "implied": 94.3882301495848,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 378900,
+          "second": 196700,
+          "implied": 378900,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2024-03-06",
+          "field": "low",
+          "primary": 94,
+          "second": 94.5,
+          "implied": 94.0026775510204,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2024-03-06",
+          "field": "close",
+          "primary": 95,
+          "second": 94.7,
+          "implied": 94.99833469387754,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 1585000,
+          "second": 989900,
+          "implied": 1585000,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "PNJ",
+          "trading_date": "2025-05-06",
+          "field": "high",
+          "primary": 73.6,
+          "second": 73.3,
+          "implied": 73.59584599797365,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [],
+      "adjusted_max_relative_diff": 0.014091133642287604,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-19",
+          "primary": 42.509,
+          "second": 41.91,
+          "relative": 0.014091133642287604
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
+    },
+    {
+      "symbol": "REE",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "REE",
+          "trading_date": "2022-01-19",
+          "field": "close",
+          "primary": 64.6,
+          "second": 64.3,
+          "implied": 64.60515210098357,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 118300,
+          "second": 99800,
+          "implied": 118300,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2022-01-20",
+          "field": "high",
+          "primary": 65.9,
+          "second": 65.7,
+          "implied": 65.90452261306532,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 65,
+          "second": 65.3,
+          "implied": 64.9969849246231,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 212800,
+          "second": 172500,
+          "implied": 212800,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2024-03-06",
+          "field": "low",
+          "primary": 62.2,
+          "second": 62.3,
+          "implied": 62.19426608016849,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 756400,
+          "second": 436400,
+          "implied": 756400,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2025-05-06",
+          "field": "low",
+          "primary": 69.7,
+          "second": 69.9,
+          "implied": 69.70266616123327,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "REE",
+          "trading_date": "2025-05-07",
+          "field": "low",
+          "primary": 69.5,
+          "second": 69.6,
+          "implied": 69.49977556819661,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [
+        "2025-06-10 close 76.47 -> 76.5"
+      ],
+      "adjusted_max_relative_diff": 0.004615693357415149,
+      "adjusted_over_tolerance_explained": [],
+      "adjusted_cafef_method_differs_ssi_confirms": null
+    },
+    {
+      "symbol": "GAS",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "GAS",
+          "trading_date": "2022-01-19",
+          "field": "low",
+          "primary": 105.5,
+          "second": 106.9,
+          "implied": 105.50907832199148,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 664500,
+          "second": 548000,
+          "implied": 664500,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2022-01-20",
+          "field": "high",
+          "primary": 108.6,
+          "second": 108,
+          "implied": 108.60527284580672,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 108.6,
+          "second": 107.2,
+          "implied": 108.60527284580672,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 717300,
+          "second": 346900,
+          "implied": 717300,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2024-03-06",
+          "field": "close",
+          "primary": 80.1,
+          "second": 80.2,
+          "implied": 80.10536563324872,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GAS",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 2289000,
+          "second": 1828100,
+          "implied": 2289000,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [
+        "2025-08-27 close 68.95 -> 68.9"
+      ],
+      "adjusted_max_relative_diff": 0.012942240307448808,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-20",
+          "primary": 70.776,
+          "second": 69.86,
+          "relative": 0.012942240307448808
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
+    },
+    {
+      "symbol": "DGC",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "DGC",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 523300,
+          "second": 444100,
+          "implied": 523300,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "DGC",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 758400,
+          "second": 722700,
+          "implied": 758400,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "DGC",
+          "trading_date": "2024-03-06",
+          "field": "low",
+          "primary": 109.8,
+          "second": 110.7,
+          "implied": 109.79999197339755,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "DGC",
+          "trading_date": "2024-03-06",
+          "field": "close",
+          "primary": 113,
+          "second": 111,
+          "implied": 112.99478500171999,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "DGC",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 3678100,
+          "second": 2185600,
+          "implied": 3678100,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [],
+      "adjusted_max_relative_diff": 0.033192834562697525,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-19",
+          "primary": 44.696,
+          "second": 46.17,
+          "relative": 0.03297834258099167
+        },
+        {
+          "date": "2022-01-20",
+          "primary": 47.801,
+          "second": 49.38,
+          "relative": 0.03303278174096778
+        },
+        {
+          "date": "2024-03-06",
+          "primary": 87.363,
+          "second": 85.82,
+          "relative": 0.01766193926490627
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": {
+        "sessions": 487,
+        "first": "2022-01-04",
+        "last": "2023-12-18",
+        "primary_to_cafef_ratio": [
+          0.9678735339112698,
+          0.9681181563534504
+        ],
+        "rule": "VNDirect adjusted close kept: SSI adjusted close within tolerance; CafeF adjustment factor differs"
+      }
+    },
+    {
+      "symbol": "VHC",
+      "primary_sessions": 997,
+      "cafef_sessions": 995,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 995,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03",
+        "2025-08-14"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-19",
+          "field": "high",
+          "primary": 62.7,
+          "second": 62.3,
+          "implied": 62.699920244184725,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-19",
+          "field": "close",
+          "primary": 62.7,
+          "second": 62,
+          "implied": 62.699920244184725,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 375800,
+          "second": 307200,
+          "implied": 375800,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-20",
+          "field": "high",
+          "primary": 64,
+          "second": 63.9,
+          "implied": 64.0013772326232,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 63.6,
+          "second": 63.9,
+          "implied": 63.595963103193576,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 506900,
+          "second": 432400,
+          "implied": 506900,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2024-03-06",
+          "field": "high",
+          "primary": 74.5,
+          "second": 74,
+          "implied": 74.49262598325384,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2024-03-06",
+          "field": "close",
+          "primary": 74.5,
+          "second": 73,
+          "implied": 74.49262598325384,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 999300,
+          "second": 567100,
+          "implied": 999300,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2025-05-07",
+          "field": "open",
+          "primary": 51.7,
+          "second": 51.5,
+          "implied": 51.6954514881462,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "VHC",
+          "trading_date": "2025-05-09",
+          "field": "open",
+          "primary": 52,
+          "second": 51.9,
+          "implied": 51.99787197421436,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [],
+      "adjusted_max_relative_diff": 0.020193076659431073,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-19",
+          "primary": 46.397,
+          "second": 45.88,
+          "relative": 0.01114296182942854
+        },
+        {
+          "date": "2024-03-06",
+          "primary": 70.024,
+          "second": 68.61,
+          "relative": 0.020193076659431073
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": null
+    },
+    {
+      "symbol": "GMD",
+      "primary_sessions": 997,
+      "cafef_sessions": 996,
+      "ssi_sessions": 997,
+      "compared_with_cafef": 996,
+      "only_primary_confirmed_by_ssi": [
+        "2025-02-03"
+      ],
+      "cafef_divergences_primary_kept": [
+        {
+          "symbol": "GMD",
+          "trading_date": "2022-01-19",
+          "field": "close",
+          "primary": 41.5,
+          "second": 41.6,
+          "implied": 41.51199401223261,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2022-01-19",
+          "field": "volume",
+          "primary": 927700,
+          "second": 728300,
+          "implied": 927700,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2022-01-20",
+          "field": "high",
+          "primary": 42.4,
+          "second": 42.3,
+          "implied": 42.40825247381168,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2022-01-20",
+          "field": "close",
+          "primary": 42.05,
+          "second": 42,
+          "implied": 42.0626435130951,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2022-01-20",
+          "field": "volume",
+          "primary": 647100,
+          "second": 463100,
+          "implied": 647100,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2024-03-06",
+          "field": "low",
+          "primary": 77.5,
+          "second": 78,
+          "implied": 77.49253012048192,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2024-03-06",
+          "field": "close",
+          "primary": 78.8,
+          "second": 78.1,
+          "implied": 78.80009638554216,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2024-03-06",
+          "field": "volume",
+          "primary": 2200500,
+          "second": 1523000,
+          "implied": 2200500,
+          "decision": "KEEP_PRIMARY"
+        },
+        {
+          "symbol": "GMD",
+          "trading_date": "2025-05-07",
+          "field": "low",
+          "primary": 52,
+          "second": 52.5,
+          "implied": 52.00446843265527,
+          "decision": "KEEP_PRIMARY"
+        }
+      ],
+      "primary_corrected": [],
+      "adjusted_max_relative_diff": 0.5438871473354231,
+      "adjusted_over_tolerance_explained": [
+        {
+          "date": "2022-01-19",
+          "primary": 20.416,
+          "second": 31.52,
+          "relative": 0.5438871473354231
+        },
+        {
+          "date": "2022-01-20",
+          "primary": 20.686,
+          "second": 31.82,
+          "relative": 0.5382384221212414
+        },
+        {
+          "date": "2024-03-06",
+          "primary": 40.98,
+          "second": 62.56,
+          "relative": 0.5265983406539777
+        },
+        {
+          "date": "2025-05-07",
+          "primary": 32.606,
+          "second": 48.91,
+          "relative": 0.5000306692019871
+        }
+      ],
+      "adjusted_cafef_method_differs_ssi_confirms": {
+        "sessions": 992,
+        "first": "2022-01-04",
+        "last": "2025-12-31",
+        "primary_to_cafef_ratio": [
+          0.6491315136476427,
+          0.6667751736111112
+        ],
+        "rule": "VNDirect adjusted close kept: SSI adjusted close within tolerance; CafeF adjustment factor differs"
+      }
     }
   ],
   "ssi_files": [
     {
       "path": "ssi/prices_FPT.json",
-      "sha256": "295a4543ca0ce9bc4ea283fd0c43ff7bb6d74530d7ab01dca888d46844055ecb",
+      "sha256": "0d71224833624fd047caadc8d85d41bef2b5dbe0086ee3b9da34acd809fd77f7",
       "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=FPT&from=1640995200&to=1767225599"
     },
     {
@@ -318,550 +1083,1845 @@
     },
     {
       "path": "ssi/prices_VNM.json",
-      "sha256": "1ebaa94c62d27352ffc2ea55ed9d3228618659bf9f032ffbddbdbd7c474201a2",
+      "sha256": "a642e6a6dc5517ef099306072082948c2d5ff9fe6f111f734a7db553dca232d3",
       "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=VNM&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_MWG.json",
+      "sha256": "fb7da9ec85c26e8bd3c384e2f199bbeeedabf2e34758c2f3ef82c62475d68fc6",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=MWG&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_PNJ.json",
+      "sha256": "e23f08d2f48fa5d72943c2de2fb97e8b3aecb5f33a06a900bf78fe2a7377eb95",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=PNJ&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_REE.json",
+      "sha256": "c96826ff4b198c7ae2c391f8a34e43d790e597042e240dea9adbf5bc962a52ef",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=REE&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_GAS.json",
+      "sha256": "f9d82eaeafc3372e0014aa619e99507b916302ff0b2f31b378a6184a390880cd",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=GAS&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_DGC.json",
+      "sha256": "ab4cd1de8418cdb5e53d17297612d64fd195ea3942bf8532d5f4d007431999a6",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=DGC&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_VHC.json",
+      "sha256": "039ecb8d04d0d47938069e3c6c82d1883a1dc08f42f7dd45242c457df8cd9999",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=VHC&from=1640995200&to=1767225599"
+    },
+    {
+      "path": "ssi/prices_GMD.json",
+      "sha256": "29288a1136082bb3c2ca1ac33de40fadf4f8a8f7b493dc0ed2e33f9398f118cc",
+      "url": "https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1D&symbol=GMD&from=1640995200&to=1767225599"
     }
   ],
   "cafef_files": [
     {
       "path": "cafef/FPT/2022_p01.json",
-      "sha256": "014cccd6f264f57cdeaf927b83fcb3bb10c33bf923424a71fdc619cb22c00c2e",
+      "sha256": "56a4879c698b36a03089455c70bf2f4575071d39506908259915a7512059b610",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p02.json",
-      "sha256": "ec18fb818d5ce2580bcae17d835d7f2a264f24876bf39ba6a377317540e316ca",
+      "sha256": "4a6aef7f6f64033cd1057481e11107c8e8a0ed20e59ca547bf0798f06eb66440",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p03.json",
-      "sha256": "5729186140fb8de3a5c30413e4b618b2a26d7e28201370c2eaa904fffefdf3e0",
+      "sha256": "92c7f72f9526564c2551faff7eebd2392a1fa44ac7af872683ad8e18cc92f5f0",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p04.json",
-      "sha256": "3bbcd9d8ed8c6125c2a21be185454c692919e4959aed621cbea07bd35c95385e",
+      "sha256": "1a00dc3230918c3117b27d62737a13657414d96732378506eb7d0ab513f88bae",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p05.json",
-      "sha256": "f128f76eebb5ff8bfdcfbcb99d24857714acc347af12a06cbb2ae24390c92fdd",
+      "sha256": "6fdc6c48ab30c4d20cbd57d8a07ba7c10593b46b9dbc514351784a7608ba4406",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p06.json",
-      "sha256": "3092945154c3ff13c38656c53e3332976ee67546a074ba2e5f8ee1b91e002d91",
+      "sha256": "c11bd5e78d2d885630079020425bd090c603d9bc408f48450442712238cbed51",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p07.json",
-      "sha256": "e1771d7f8a1ee99306a84351fcf943b11d83331e92b505f6c052ae60b670c9bd",
+      "sha256": "2e9c460a6cedc395f1a97adc27d01c3a626a0e331ba0e265ed01e7ba654bb4f0",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p08.json",
-      "sha256": "df8f905285100749af726b9c71283bda4d2e31a7f1d8e3f410999dd3990d400d",
+      "sha256": "2a0e0a9fdab8b280b5b17be7bb40030986e890956d279ed50a7ed933b622ab30",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/FPT/2022_p09.json",
-      "sha256": "71e3f0083a4fbcdeac963dc5807a1477ea0b1d057c670b2f84c0e7f610fd5f2f",
+      "sha256": "a11c26ab4b63b000aaa7926374eab655c1e85fb742658c7cf93053bb108c349d",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p01.json",
-      "sha256": "02779e684173e908fb945ec21c2cb9d7d7d01326073b4142f025c364044b0356",
+      "sha256": "dc3688e3374e122e1e46e6f37c49e6b7b94503ee8a7d876f3e361ffb4e6e3830",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p02.json",
-      "sha256": "dbeb111a1b56991fabc2f1ebb20416a698451ffa35adfe84609b9d532ff9998f",
+      "sha256": "4c54825c81196ed4ba52ad0215bf76687985268e74f13f0a31b6635e8b245ced",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p03.json",
-      "sha256": "e14f11fea3cafe9f33b35b041340db8bedd56dfcd6cc57678ced64c46a59e180",
+      "sha256": "bbc1fb792f8f1b5672535c39455deb2828170e2b93fae5f095aa0edf0e5c110c",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p04.json",
-      "sha256": "a5d1141916f209c9c9fe50966e3183abf02bbd6582b31d25e0137e54ac3b0340",
+      "sha256": "8441d6725f6be3d9fe6aeb2041e6a911843067aa383af28afa0ac59376ace095",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p05.json",
-      "sha256": "d6289d93d3b53641c0aa22e3d534dbaaf6e7536407628c2b1e0eb544f6c43d88",
+      "sha256": "19e6840a9cfe6d5bc1e69c50bcf0de920d24257f735fe81ae4aa481671a81bd5",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p06.json",
-      "sha256": "599a44e605a67ac31bcaccd0444976a5a2fd72fab4044d815ddba3ecec330dbc",
+      "sha256": "ff6fc0cb6c68a07b347362ca60b438b2f0382d96705f1da1ef0a763aafa2f583",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p07.json",
-      "sha256": "bbaf45106cbf3d6f70bdb2e0f799fdad18433cfb85d73ff92c4ec72c8533b219",
+      "sha256": "11ccbfa1b6da79bc6d0561a1e4d505ac7ef140d58d2326378c564bf94919a124",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p08.json",
-      "sha256": "14afd058c551becdbd0fb391e28b2100cfde22df0cc508130796246e3747c6c6",
+      "sha256": "7644b75f8ab3a12355c14dc2295713a7e1e3c42f2e52bb00924283c034771c13",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/FPT/2023_p09.json",
-      "sha256": "7ffd9a57f8ce1fb52ed8e8cba3268c0b40519cd24633cb92624a4872da09515b",
+      "sha256": "4f4bb011315caafd4605fe52e57f7787f3bfd3f855d287e2c5bd21f6f6207b7b",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p01.json",
-      "sha256": "770267cfef6f68463b3618a1cb17d135ae38e9de5e53d4b44fe67f78ad0f5ed8",
+      "sha256": "452fb104fd7df9e3bda1b09f2e792e9daefb04d96cc8a520e2d41ebaf00fa27a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p02.json",
-      "sha256": "da50a7df8d4e26d8916cd01356da9061782e3497df900eb55557cb5025d01851",
+      "sha256": "568e749afc65b863eb17129fcd9215e54bbda627b94da89901418b401e1bf3df",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p03.json",
-      "sha256": "87e2ddf9f678482a72672cfaa0b8b4c8c03e99142d481d56f059deb8e567defa",
+      "sha256": "c9b4e4b34d993230812ca282c70c9f5cad28dcd2cb92b3cdb2252350a1bb069d",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p04.json",
-      "sha256": "2b8874f6a65ef296ca11bd22ff67397430856758bf15b1990c24ee88162a4936",
+      "sha256": "0b1cff1bdd9dca28ec0916a740c5bbdcdfd1a0d1e9521b673c1667b269c2abda",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p05.json",
-      "sha256": "25553f8d816945129c82b9a054faf9fbc825951ac3f12ece9aefc653471ccb50",
+      "sha256": "cd859d257547f6d1cd6ce242c8008931f0ba7b30ffa61a0d63b32605b0288162",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p06.json",
-      "sha256": "acce7b384f64b8e12d3ee3db8e743910f0a47e11dc34f51db9d15a01866d7b78",
+      "sha256": "b59a7c6a78a05433b1a64b41b1cdf8d6e6a1235c610dd4a76fb6cc04f5f2efb3",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p07.json",
-      "sha256": "3ef272785e1bc6fbc404dcd407405de81230b582d55bfa1097574d758e4f107b",
+      "sha256": "52f805c2f9425b49edcf747c3182d39fa7eb5d0f4349c35e9b30e79b182b2a87",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p08.json",
-      "sha256": "8281395aa745b5c54645ca03b4eba5a479a23954b24b74c45ca06c31ec2218a1",
+      "sha256": "a208b61685b7b7343a6e0fb5abd113f8c429e3b8ae45678c4065d233c0fecded",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/FPT/2024_p09.json",
-      "sha256": "eb93b4539de03afe932433c76f330320525b6b98174ec80c0991662c65a5d518",
+      "sha256": "81708cd981904e7f3a99f8656cb571ceee29d0f93d332269214ce1fa1f71f101",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p01.json",
-      "sha256": "ddc6901cb8bc4c7bc1174c4ec43fbc44b54053e64dbd367438ff626606338887",
+      "sha256": "8a962e2fa1f2233f420b587c276fa87be19cb9449e630b7dfae369eb7f07fae2",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p02.json",
-      "sha256": "6b7172bfc5d381929c21bb5c7aa2303c9238bc71c2dd8d4710c08c0f374dd2c3",
+      "sha256": "5b5218d8aefda4d1e64dd3b93eb3bb54ac5be19d2e44766147a6055bebcea4db",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p03.json",
-      "sha256": "0546d8797858fec86d026332639d57c7f30521ace274e3d3cbfbfc1770fdf118",
+      "sha256": "e7730caf8c1260c39e808f26c1b6c0f54ffd37e0f0f2a2cfd341423de454cd54",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p04.json",
-      "sha256": "e6e6c9e85ddcb7313aa89283fa0bcb48f20f9853de49f8946c00465ff8d5874f",
+      "sha256": "00f10a8c5a3a01089cb2051a6ae900f43ae026582e033a4637716360c12149df",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p05.json",
-      "sha256": "b60f772ea4bca5174da8b45a8310c4f92529fd786945bcbe634c5b4682758ca6",
+      "sha256": "7ceed9ba4c0b815a96992b553eef41701f52821fbbf71a5e63882935dc3463c8",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p06.json",
-      "sha256": "3c8d7f254a10bdabeac8532385e68b08d2cf00ec3dfd7349c4c5ce5efe98f539",
+      "sha256": "8827502490ff509406121bf212aee03e2dbf2657f8414d3f52bd846ae75f2791",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p07.json",
-      "sha256": "33995a18fa8b0202c17eaa61e46798c55c172c9c87425efc05be85fe6d45e188",
+      "sha256": "50bc3eeae5a52979f610fc5129e10bf382c182047a5a6b83a4e69d899379b1b7",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p08.json",
-      "sha256": "aa0bac20fdfd399295d3b28956f766294f21bfb81c62f586f7ed584b86ea4822",
+      "sha256": "f920c07cb5d888b2d344c042cb42b56b83cd4341f0d5d5ca7cf7ab878beda509",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/FPT/2025_p09.json",
-      "sha256": "17b277c927aad27278ae256f36cc300f32f76e44efb3ca739a7fb211ae2ccdfb",
+      "sha256": "8dfee9db337e714d5fb25553333eb724c87ff7e9a6da42b6521c2f314d5e33f4",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=FPT&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p01.json",
-      "sha256": "7a84ffb23c8f82285df1214305888b71c9bf3a797426d2855043c2875cc08db3",
+      "sha256": "c7d71cc3b92c5acc3190235c5aaff5d4d3a4a8dcd79ffe48d80eeff3f260a780",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p02.json",
-      "sha256": "03aa52a8f71c1b3dec95e6cecd09d434f8133c8b62523e2981e3b1c43dadd7dc",
+      "sha256": "8629f7fc8ab69158a19a7efdaf4e463c0beb5bc01ac1a2d0ac149d86801b356e",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p03.json",
-      "sha256": "885feb6fe1b0fdef176c86d207b1678ec47a23a52f94089987cba5a7b1c59343",
+      "sha256": "204a83fbe073eaa01d2fae15d4cf09d462cb30c772d1dda5aa4e3d957948aeb7",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p04.json",
-      "sha256": "eac522437a8ad4ebb384490633cad5fb065e6e8b195d5d0bce27ee078c83ac19",
+      "sha256": "9cf8c42596940a0387d697a11c023e20b1af2dd872606a764836f580be7d01f1",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p05.json",
-      "sha256": "6e65b6974e1aa1dee149e89a446f688bc0c0fec4e27e0d4f767105d78e94e344",
+      "sha256": "290e0d892474300e2e45143722ab88fa77d0c99a0e5d61b11ddf78d4747f1c1a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p06.json",
-      "sha256": "2355e425f302318a7d0434d63ba5aa95d4e92821fd401bd82d5a444a29eceb51",
+      "sha256": "ec78fc9fcc9110a8a8a1eee0fd1d4907ffedbb8a1ecba66cc72c1cf3c8de6e18",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p07.json",
-      "sha256": "907d128443b6b9fcacdeb641aaf00bdd7100c022bfd3e86fe517aa7f994c7026",
+      "sha256": "dc34bc0bfc24e35cde0d0c8fbfc37015842a61e73f9fe57b827fa9cf22ffa3b4",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p08.json",
-      "sha256": "8460e50a4dc83492a50e10328995bda295a779d0c0297fabbaf32605d4e74425",
+      "sha256": "e774b7271c7b04560af27dd7ff3b5e75ef48c6bbab3ef5d18e4cddf53df3d6cf",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/HPG/2022_p09.json",
-      "sha256": "5f298f1acd5b2eeb518bf1739fddb4f8df1ba0f426c3f70001e95ee55113bd9d",
+      "sha256": "8d5041550d84064d10e4d878c80832cabb48404dae3ffd3c01279fbf84df753a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p01.json",
-      "sha256": "e3c3e7a09266128651ed7ddfc527ecf330b89344c791deda60771591da4b52be",
+      "sha256": "d4a4439a1c8f960a3cf68140a1354fca8e690c13f07355f18d0b51fae1551a59",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p02.json",
-      "sha256": "c7efaac3c488f19efc2b0e31f7fa96ed6bb6978c54589b3dfa5e5a8be3885b72",
+      "sha256": "345d9fb94fac42041cb638b45d56099cb6df7e2f28e7ab2197a4a22037835998",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p03.json",
-      "sha256": "5ce2fef453c4423eabf0229773b9a8e635226eea4869634912b02c4643952466",
+      "sha256": "681cd2f4ef24f9ce39e5d547878ecf105247e6d5ec8ef4e1958cfb47290c1701",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p04.json",
-      "sha256": "f8d352100f9004c45c048769e57fbb6f58d8fa0d2337bc1aa8c47f3c02aa7ca7",
+      "sha256": "844d8d30acccbc602a96dd16bd45a1e6da625bde5b14753f498529b671377cde",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p05.json",
-      "sha256": "36739b59dff530b6384434a50a4fb97772280aaa6cf5d6dfd1210b7e750baaeb",
+      "sha256": "c9a472b2e935203d73c208493f272bb2ffea1d0eee46d7dfc85574afc70eb642",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p06.json",
-      "sha256": "6b137552fecfc0800bf3d567d8b717d153af4a2213511d81036378732b070eea",
+      "sha256": "67a0f669462e902a3acd00060aba6128b80107fa10f1148425b8d3f8ac7e159a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p07.json",
-      "sha256": "2c1930eaa8e82cf2131daaf870a26dda4c955733e37a0223c296ef99d7f02d73",
+      "sha256": "459ff15eaee3880c00935e810afef04a295ae8158062b053d3849ff59c3e2aa8",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p08.json",
-      "sha256": "297f68f90e451252b3b679cbdb98249ad7393d01897f8a4882bfb91ec0d18f0c",
+      "sha256": "f0ce7cc885e0dc3225388dffca1497edc2651e81ddafbb93ba923290cd0ae443",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/HPG/2023_p09.json",
-      "sha256": "09fecdae1d9a8156004726202a81d704dc5a072b7a4f48945d8969b8bba6718f",
+      "sha256": "57993c4d87b45c322285fa22649d4c1c7c9703205c611a8cb5ec72bf08954513",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p01.json",
-      "sha256": "913bc99b2cf98e1c3f18ae4b782c638cd6238339756e44d93740885c8a4ed11e",
+      "sha256": "800105e1aad5c6b339798ecfd48cb185c91f821f66b63b6e7efad75a86b5d6f7",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p02.json",
-      "sha256": "1e2c240c116d9ec1a44928f30278cc80ccbd48210abf0f27aee9773fb922158c",
+      "sha256": "b7427e666905d408d162b4abf7035a1db68eea5885ff25f1bf82418bca979b3b",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p03.json",
-      "sha256": "f21527693be89705975aef0f97c15c8148b7291e892653235782d6a62b67f48b",
+      "sha256": "f55d0fecb8a00c207b60a7f9591bc6afd0be96be87b57b98c64631484e6f629b",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p04.json",
-      "sha256": "a29fe2cf0568a1fa232386d41cdbab29263b0e02ebb30a4c838959fc4c51b2d3",
+      "sha256": "2626efddadd40a62f932affdb453eda71cbbe7f33afa697335332433c435653a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p05.json",
-      "sha256": "b21f333cae5a001bc89739a16c5ecb0952a2b3f8b65357a863cea82baf367453",
+      "sha256": "4a2097767767a8fbb95a2238db49bb39153150dde9e167c7631d4ba9d1508531",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p06.json",
-      "sha256": "745bf831a111ace722483f954ab92bbee1317c8abd0a870a2210ac9499d8fc94",
+      "sha256": "09c23cbb6973cd03fa31c44ba57ca42630ce063f580ac00311b6878c7d0a4ece",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p07.json",
-      "sha256": "528308c5bf0b3d5911a2164475fbd580a902b86e51574cdb88279bb5395aa085",
+      "sha256": "48ecee89e024b3ca80cf5ea0eaed3ed332f3897592e37a6e8a3286250389a8f0",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p08.json",
-      "sha256": "b49d084606e0415058e2ed280630c6aa629c6a730ad9c060a693c648f4719e48",
+      "sha256": "ad0d0e7f10fdf506d56e1d316870ea68c4a04f691f1347128c2ffaa4cc6f6272",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/HPG/2024_p09.json",
-      "sha256": "6a051b1995538effb5b49a81570a2171c9e04d27492e9135417b70643f02f8a1",
+      "sha256": "1404d18a585fa74515f088c0fb56e0a1a36cec94d005cae80873835105edf866",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p01.json",
-      "sha256": "f46fe6e44ceec15246ab3b274c3370a8c092f6a6dc4819aa1f71866fe79fe637",
+      "sha256": "d9fe37f3f03929ba629e2f8267c7c6e005a1cd14868fa4a09d7df50f5bbc508a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p02.json",
-      "sha256": "2138e730e28df9c538d00582de28bddbb2589858ece52e76cde78298db2be69a",
+      "sha256": "dc43dfc5d98718035aa4bda83035bed8d46413bc0454aa1170986c713f20d0e7",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p03.json",
-      "sha256": "acae02ca9ca9fd38fe89dd1a08ac67342609294ba21d75b1470f0ece57a1a36e",
+      "sha256": "7d6edddd5f7b4783610feaab94cd99023a5bf8e65e9a9658b594d93eb26bd713",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p04.json",
-      "sha256": "b466941d67babd15d664b0f91fbc070590c2012afe191b607f858b3f2ec68e78",
+      "sha256": "9f0564f4efba23c707ce1a9c1499b4c6860e4899741a4c83a6157b2c156a9996",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p05.json",
-      "sha256": "332abebb5ff776569470dec3c0591b958b903e4b50ec58e866601d47752b9d08",
+      "sha256": "35913efb20429890f29234f91da8da6259c105645c090b84edd6273cfcec89f5",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p06.json",
-      "sha256": "919c4bd54baf26144a3f15d27f2d68a74d776673ef39ea8cc2d3de4a0f27b783",
+      "sha256": "e830bcd1c03b324db5584f6a3bd6ccd51fa24b3e46fa5703d01825acb15b0cdf",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p07.json",
-      "sha256": "b7e95e2ff175d2c3b2c69718d2168f951eb8d9f100f7a5385a40da652e8f59ff",
+      "sha256": "ecc27af93d07c22826fc00c797230771384b0052c520341c521bc8c39db4deb1",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p08.json",
-      "sha256": "51581bc5e6e9d424fab55ffda55d1484bf33b8059872f35a3d1e45ec499b6ad2",
+      "sha256": "0a03d2f9859d35a5e7b02edc75e5fe123a0b9845cd7f2f98fd1f1dcba2523a91",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/HPG/2025_p09.json",
-      "sha256": "f27a8b4a00507802e30517c055c1650464ce88cb964fd1196e18ecb84c187640",
+      "sha256": "af81d4352676f3ee187cc091f5ab8e56921915c7b9e00c4c8f8a402ed119698e",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=HPG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p01.json",
-      "sha256": "0839d18aa2cd471547558a87ab30c7c755ef2624c1e4837d6914a870e4bc1426",
+      "sha256": "f94bfeec7100cbb878a88767a0382b7bada0224ddef444d10b3a6cf1fb904ad6",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p02.json",
-      "sha256": "9ef8c7344c8e54f7c466e9c37fefbc309008f7cba2d574cafbcecf99ba3241a1",
+      "sha256": "5350a6fbef394fb9e5dcda2970383228cb1b5033d76da486a88057bfe7600f07",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p03.json",
-      "sha256": "0a85f92cc763fc6f55c9251a6d326fc127dccbaa745e79fef5cd197d7d94bd76",
+      "sha256": "19cd7cb907b8368ed97e3cfa24e640489b9800e6c1189d1a47e8c79364b147ff",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p04.json",
-      "sha256": "2b1e5c0b0c265e8d17a679b719edc1ec320e58aeae35b8d3d61323a85b092d3d",
+      "sha256": "61e8e8d8acfe6e2908be5aa2c68802175e1093ceff4f592ab7092e5023f7e0b4",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p05.json",
-      "sha256": "aff7a286c539900207a7edba0fd7f50f3c6c1e0034085ffb8bb82e99ba5b128a",
+      "sha256": "3de6010b37d4652fd77c402973730150e147afeda88e2fa07ccf1db6d7e401f5",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p06.json",
-      "sha256": "244ada3aad1bd49195d5c3378dd5fa95ebf6b220be2a202f4df50390f8662cbe",
+      "sha256": "fce050b9f2622f724f601edbea8fca96856abecaf8569abc42e93ef7855d2a36",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p07.json",
-      "sha256": "641b799acd0c6e46f14d538858af907d0d029627468f597267feef115614ea2e",
+      "sha256": "5c9e33587d30540f78be57059a2dd62a014e3469803e52edbc0541415416b5b3",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p08.json",
-      "sha256": "c5878ec77c776ad02b9bbcf70f43f054241b535c5b4b5bd8a311001a0afa7940",
+      "sha256": "80d11d31e33b30ecde0f40c282e33d832c03a61860052d64a41670776889bfc6",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/VNM/2022_p09.json",
-      "sha256": "61abcfd170d2969abfb66168d6969bf2c87deaea824919c19aa37242f8ae9486",
+      "sha256": "bc07c23a8f4b1701ac076a7ea044aaf0c3933e874b4b71e372661e4da5380b96",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p01.json",
-      "sha256": "b52318b2e1c79afaf0273e79d93a42e2b08c36129f549d3a4598c9eb6b6b5e19",
+      "sha256": "70c876067bcf583a83a653b3e4635944fdeb8ace3a0fafd8c82669cb53aa54ff",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p02.json",
-      "sha256": "b9c5b3b6e415200942f2acd63454a99ef13701062977b2831864328eca7dcd10",
+      "sha256": "301ae3fcda2b923c3781ec4652e954cc9e5747f0ebf71aaa6aba3efcf529f3fc",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p03.json",
-      "sha256": "2ab60dccc97531cc3a67b5037abb51c8e8ed378729722ffd0784f0702b7c12f7",
+      "sha256": "b661a4401aa81a038d8d296dd40a2e0e6ce30104ff51e2905c03a1bf9c527a7a",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p04.json",
-      "sha256": "d64cf6945b1cff2cfccf638a56d89c93fbde61e89c1156092c96e21bac88af1d",
+      "sha256": "2a67def868f8d3bed154208c936d76b15b8c6f7b26f2e79daddd2ab19753ff25",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p05.json",
-      "sha256": "2424353555dba325c4ea66f350e5c544f246eabb25f3c863e69d02dcab2cdce1",
+      "sha256": "7d6e3113038cd8b4561c89511086677c40d4393104d8728e39d7868c1e485aa8",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p06.json",
-      "sha256": "09c8fb70971512d83ffcf0b59cb0ce17a27fed18d740de76ba27d71e24d0c620",
+      "sha256": "fbb62e769fb3aa66a3e9c1598f0d5ba96c580412f407fc48c9b6c7a85349a299",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p07.json",
-      "sha256": "7e696d74490add775d7e6def356e618bacce1abdadd68f8194b7ef1cf5327e69",
+      "sha256": "9a7b31bbf272a55f3940019a07e16ec1d7d909d69fff87044517550b25a981c2",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p08.json",
-      "sha256": "f80d338948a3ff04c6b0e44af5282f9166cbf0013e2c0a588721de191a23f4fe",
+      "sha256": "df80e0dae7080af8aea526c80bb8fea7316ed3789509604f3da552a6c8591d31",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/VNM/2023_p09.json",
-      "sha256": "c8c776c14238a3ea31fe2d509299383e8d8d8216084ae4756b276bbfd460ed00",
+      "sha256": "ac2fb2bfd5c7fb003a11911ead4b17b7cdd205dfa9aec1b0d75653695a70fbd1",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p01.json",
-      "sha256": "98569523ebcdc4779520f25b1289a28a1a7d2392a9c0c418beca30891d025b55",
+      "sha256": "1824d24d6ab4f28694879a32f5645471204452acee1c6164799fbadc8f65ca8d",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p02.json",
-      "sha256": "45813752b50b6ef8872393d2c0b444d75ada84ddaccae704f6bd32f396b5826c",
+      "sha256": "85aa5158f8ccbe2b915e8a8021c95048c13cbec0832f6e68270824248fe1baed",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p03.json",
-      "sha256": "86a44ba0d4974d68936bf4fa785140ffd47853debe8b8586ae617574407ac498",
+      "sha256": "a06e9fea7919024547b3be3877a23f442e3f825f0c3943f39b12b8c186d37951",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p04.json",
-      "sha256": "849582edece3dda439fb8650e4fa432e6058985a8520ffc49e89c0613c19cb74",
+      "sha256": "8657063b4bf38ab9a873087d6647c4c0d8e8862079d805763d1b2e08a403c7e2",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p05.json",
-      "sha256": "312bbd5dbebd854ace455319e1443a444579ae6570de5da1c89003a94815c01e",
+      "sha256": "cfd0e7caae688d49f8007372c86c8eddecffaf1a0e568ab6bbab04e1ead7feea",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p06.json",
-      "sha256": "1e481489845c3213f833393f778665e14a1c202cd21684469b315b6d92a56570",
+      "sha256": "6282809bc5919be7671d56ea8987316a645dc0543fe9ab9428921cfe6db20f73",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p07.json",
-      "sha256": "9b490a01363d7b60c73b263bb04cb00ef724bc49f7a296bf9223da45374a2ad1",
+      "sha256": "0579341f11076973819e21d0bf2f60742ca0bb20e5e40aae7f7bb8422d709fe8",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p08.json",
-      "sha256": "bf9afa1c91a999eb8b90913c342fcc759bb6262bf10b5eb3669855f94ae52091",
+      "sha256": "2091ad96b0834f06e2a7f2d2f564e51bd5a641539b74af79c1c9e1c4354df3d5",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/VNM/2024_p09.json",
-      "sha256": "067071e37ee88041a38c1a76ab5becdcac9de465dc34733ef96eb8c011d5d3b7",
+      "sha256": "c62db626647b5abe1ac974259f4d98cc6e9b26e643fbeaaea521b9bc1b0b6aca",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p01.json",
-      "sha256": "ca188f2640b44e23c31cf4ad77c36ca3c6712063e6355b4d64e49064ac1846fd",
+      "sha256": "26049e0526d3181f5cfc2790b72916c6cadfe7d4f8846a95ba9d063282c8cf3b",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p02.json",
-      "sha256": "4a73fb4679a9d23d7d0cc46ac62f12b2abad2073fce8c941635a983112c1f6eb",
+      "sha256": "8f560a2fdefa9d149b17f6209f44e31aa61174d786f584f178299dcc49025fbf",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p03.json",
-      "sha256": "61a880895dc0951642e2b5245f1ef31fdd8e5b12dc10a9e2fd9f3d6c3928aeab",
+      "sha256": "ce7a8f3fa7d342ee0fdffad5426300ccf3a4b207aba9b4b551b071cebffc6588",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p04.json",
-      "sha256": "e62b5b1ed5010c74436c12c3f7e7c75cb4ddd194bcb1eae50b5c2b69f91195ff",
+      "sha256": "fecdd37dfb60aa6c978c083c21121c37584874ca8be2fbaa598415741be11632",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p05.json",
-      "sha256": "92594a79157db797f2cfc5da6d4c6735a3cfe830b0d9c96c5d1ad21840f0eac8",
+      "sha256": "cf4d52eaf84cdad65e3375d6750654600836b3332bb54acad3dc61dcecf6a0ce",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p06.json",
-      "sha256": "93838b93cfaabd2e388e4cefa51df04bd7c28c52da22c2794e58d48636556b55",
+      "sha256": "9d4476cacc44e678909f3583cd91300462f9e8b585ade0d25edb5a714521940d",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p07.json",
-      "sha256": "abfe13980d2750cea15136cb1671710447d438bd6c2996b85421a1a13478b580",
+      "sha256": "d96aba8fe2a3d54fb515119e8c51685d9528a3c9e8275f2ce9aeaa83c623138e",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p08.json",
-      "sha256": "2d897cca57eaa0cb76620833f760f32961c506f275106effe33814b66f01d624",
+      "sha256": "6e385b5ddc37aa9897ca01633339098c85d36bb7f466dfbe6fe33830d98b6051",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
     },
     {
       "path": "cafef/VNM/2025_p09.json",
-      "sha256": "f8bb25b66faeb969d229ede06b02f453f69ad10df4db700eb38eea9afb0accd4",
+      "sha256": "22360c8c69c9810d90566d56805d0968fa3bd11b40b79ac35b1f3dc83f73ee85",
       "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VNM&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p01.json",
+      "sha256": "28c9cd369162361654f6935c85629dda978234211bb117b55dbb093585674d74",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p02.json",
+      "sha256": "94786a3be52916605e518b011bd9025c12f06641fecfd409f6ab06a4e7fec16b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p03.json",
+      "sha256": "5cf323f07d6f99b555d4103398212625d90c0a983f52931ea39dca0fb88e6020",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p04.json",
+      "sha256": "06d0c3c61d2a0241f580d15440459644be725e4d60605b5d29f6c2fcf473ed5f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p05.json",
+      "sha256": "6d9b7bef73bc9d96d902d8060d89e02993a56f15429d874d84d0c33e2f6784e5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p06.json",
+      "sha256": "c480a78b952876006e9dbc963bcc4dae7b13e880c775d153415055f9da063a63",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p07.json",
+      "sha256": "d3d4632613994740add56ad785a300d779e6d5fe3442384e46fa3a4f85ff36e6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p08.json",
+      "sha256": "f4a72ee4308874b615cba45be5436de611211cd5a3bfec48d98341582819980c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2022_p09.json",
+      "sha256": "70afbcb8ef2bd9d98c50d15c6100fec4c0be2fa1a2e5bc602c4cf44b8839ab41",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p01.json",
+      "sha256": "1256003603a41757d10a0afb270d576f38795406cab28316372d407eaa064f6c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p02.json",
+      "sha256": "b527a6a19fb874edb3fcb32a7a490b8d611fbaa68aed5cb19c9bcc989a075d5e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p03.json",
+      "sha256": "d14a90c8372f6eeeb597009196353de802199d18e32f82785532b7927bd7fa9b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p04.json",
+      "sha256": "493e0357c73ae026cadcd9579e283c56f0cc876610bec87c30e08e39cd406c2e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p05.json",
+      "sha256": "4388505466ef6075df1877c4fb7cde4d293020d455a91336e68963d998c4a7de",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p06.json",
+      "sha256": "050fa657bdd47c37168043d2b068831e3154a7fe763f3ccad04e2fe5ff77b44e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p07.json",
+      "sha256": "7dbfbb72cf2a6b66fccf1a335f367adb3d4a0ffc342f3d353a1f0c6e9338d30a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p08.json",
+      "sha256": "7a16ca345b6dfa8d3d776c9d61288bcbbe00a1c1f355d6be2cc23273cabc3f44",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2023_p09.json",
+      "sha256": "04989bc944c70471c0726e6e9b877eb3048d5c873ea48ccc8dd28a131bbf59e2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p01.json",
+      "sha256": "51fbea3f4cce14647fba5ead38d8e64131f1b0c1cbfc6576373bff1c12749565",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p02.json",
+      "sha256": "bf7523e57099335b2bf0cabfc2fee48a889624696492f89cf773e4611c974597",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p03.json",
+      "sha256": "4c860206f381abbe73f0e3266a66e722a9c4e6550ebe73232c61d56efc711552",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p04.json",
+      "sha256": "296e84dbdb949a3e78482b61e10d3c0c91f2eea6d2e30b656b607f0ef284915e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p05.json",
+      "sha256": "7a4b69d171b9d32fbd4edd33bc7c63d9221d74399c1efdc76539e585123fe213",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p06.json",
+      "sha256": "fb1e3ba24a8c8167d4f20774a75db9fce71524ad441866e88e25a1281a4dc9a1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p07.json",
+      "sha256": "eab263057140d23f7e1c347fb791187dce1ebd7649f941918b061a2074d9a04c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p08.json",
+      "sha256": "fb475ef02ac2443d3712c831390d393aa85de72ffa5d3494f0eb05f7aec187f5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2024_p09.json",
+      "sha256": "c4022f0b9c19ddb77e3295fd7023dccc1871e57e3ea0e22d2af6127cb0581aca",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p01.json",
+      "sha256": "81158e0ea09f5f6afee9d91a55a9f8e492cf4cae80cc6605687996dd3769b398",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p02.json",
+      "sha256": "a1536275983ab48c25b44dd38b8362f19ef4efa1abe0343683190bb4cc074e18",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p03.json",
+      "sha256": "404251e91af19fd4e44105d6b9d1dd706089c52aecde7643dcaadbb375635dce",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p04.json",
+      "sha256": "ed839f689532ba4b3c0bf46e2f0d713432543d9ac690b540f696efbd94a42fae",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p05.json",
+      "sha256": "37148171ca9f22f246c4ec01ded5219cf0510712f99d14c40bc543c2a8e9e4b0",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p06.json",
+      "sha256": "b02001e10a471a77d7d07257beae1f094d4872def223ce0ff927cc4d324c899e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p07.json",
+      "sha256": "60e12346f1a4117350bc38a2fd18370b80bad3670b0ae74886efb1a4dbd7b1eb",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p08.json",
+      "sha256": "b0e72c2a29c7ba24ad6acc33bebd2c0e9ddc0d1d00292065da95b9d42d307024",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/MWG/2025_p09.json",
+      "sha256": "f49631699a25897af4bb459a515adc5b23249a8320b2034584ec444de358f547",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=MWG&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p01.json",
+      "sha256": "ad5a72617460c67e2f5af27e865f6c19be23cdba28fb0fc0081a757d49281af5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p02.json",
+      "sha256": "8444c82586501fbb4f38d02412497949bba6f087738c0547c8028da3da3d91e7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p03.json",
+      "sha256": "3bb05d20e15932a9569c055930264df6de24ce7d9e3ee09d932926cdbb6794ac",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p04.json",
+      "sha256": "57d6f11ac97aa6c1169fca81f53c58ec9e65a587d5df20c8319e999842b42952",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p05.json",
+      "sha256": "2493fde9bf6c032a4940dce1b023d7828a1d79e7d6a78dac10c35c209cee9246",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p06.json",
+      "sha256": "8a023066aa03077c5c663569f7104068d2b42f2c1ce584d556b47e7f1f07db2f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p07.json",
+      "sha256": "982f00382d676efcf6470bb9b90a62fbe0d371ec16c2f31043d758e3c8b5a6fc",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p08.json",
+      "sha256": "5100ad5a7b91896ce0969c9cdc695bf54ba45f49e592c3230cf2c186eccd03ee",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2022_p09.json",
+      "sha256": "d3b0683f681363275d1d7b625b1fb3f3a7d499451e229d596a4eb5822e90a76b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p01.json",
+      "sha256": "a2c9f7f61c6344affcb8458389a0e69fb0ba6839c921ed11275d7305fb43e328",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p02.json",
+      "sha256": "bb12e18cc2c81e250c1565c9f0cd2437601094599a90d83fd36c1be28023c73b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p03.json",
+      "sha256": "2e451e0b7621c03dcbf6a4095def464da122190e11ae29194cb5956b37dec922",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p04.json",
+      "sha256": "8cdde1fff1698deaa207db6e4e7018ab85fc14d629535c6b41fe2143f327ddf6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p05.json",
+      "sha256": "526e3a603670fe103007cbbd9818e6e55825d15c113d64c59892c9b5a95ed76a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p06.json",
+      "sha256": "bad81674ae1a3f3742e9ecba3096859c31f1bbcad257ab29c73883c2624a792e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p07.json",
+      "sha256": "41be70c8a2d24e54af9753f555ab1e29debd23d5373b215b73bb2e173ecb6f8b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p08.json",
+      "sha256": "5299a51e589a974076952742c9cb035cc8030faeee1b95e17abbfd64f8fc00e5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2023_p09.json",
+      "sha256": "6427ec0b3ad3ed9bc73e146638c86da33d485207e55e020ca0a1dde1bdd57c6b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p01.json",
+      "sha256": "154d3ea8ed92bcc9e683de320cb4757e441a94329b85f05a1520e1eacfedd361",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p02.json",
+      "sha256": "219ebd3d45179e26df186db96e4219cbbfd58640b408a16827697c1a6fc8481f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p03.json",
+      "sha256": "e10373a015a3f1150c501fad848a1a346c239a959fe2f0541318b53810055d40",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p04.json",
+      "sha256": "8c2f86f123b517bd8d9b16784e06ca3d4c744e5f0beb8306db0ee4294f14575b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p05.json",
+      "sha256": "d837c82888f0c0572e16864d4182d1a1a576a68d2c22c6d3aef1eb4309c21243",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p06.json",
+      "sha256": "56a10a1679601c00251635ec8b77e9417bee78c75837b8ca893a297b330184b8",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p07.json",
+      "sha256": "13eeecd47aaa4b84f316672033c557914168cc3dfcc33f3e61ede183ceae8853",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p08.json",
+      "sha256": "c465fbbc9eec4b97bb436e02dcdcefdeffec955bb8e091e8c018ea8c633a7461",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2024_p09.json",
+      "sha256": "247584b3239a77a191b756e935d65a6358a3ceb84f79f5dfa457a0c3bb8bb918",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p01.json",
+      "sha256": "21d18917091ae834206355d83ba7386acdb84219017ef0769bbeb7712fb57acd",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p02.json",
+      "sha256": "8920e0615b0815fbde11a470cd6d5b7fca202cc6ab6d115609057c60bcfa174f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p03.json",
+      "sha256": "2712396f6723251f8b408021c74d669d2e005e8baa74d4c8d7825c5694377f4e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p04.json",
+      "sha256": "4bb316afae964998494a21b11d3f3deb19bd961da3d2e5c4906381b70367fd73",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p05.json",
+      "sha256": "44c085058f6955a5cd2c85ca1e494629d4dd1fc6c0dd9af28cde0e017ed628be",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p06.json",
+      "sha256": "10999bd37ba0b7bed88ea89386b32a6887e669e50f0dddfe7bcdc7dba6b03f37",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p07.json",
+      "sha256": "1804adedec29eaffa735f55b4026d6d42c1b3e9eb110427f3778717ca53bd021",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p08.json",
+      "sha256": "d6659b1b9c94fc110c9d5be91d389f166d9f75e1a8fb3832fb1a6dfe9ad1b023",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/PNJ/2025_p09.json",
+      "sha256": "9bc06d29835046503fb9d703a7a1ec150f954bebbf708b9325d1e5ebf1a63236",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=PNJ&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p01.json",
+      "sha256": "8f601161739448e28bbe7c6783eca74c61a12d02ca85212987e3048f3cebebf0",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p02.json",
+      "sha256": "7557b9f3976f88ec19bed0953431e0a4fdb404da73e7d82734817ebad929266c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p03.json",
+      "sha256": "3f11b4ff924efef91d1691352cd95cc43febc0aa13df5d2eaefa82738c1c5c15",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p04.json",
+      "sha256": "63ad9b0e8ce9286009c4f51f036289dad4c4c51e28e7ed0752a5d576bc966fc7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p05.json",
+      "sha256": "d391d002fd10e9837b21251949feb956bacb837c94aacf266b30d99c544fc3a1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p06.json",
+      "sha256": "7100e82ed335b5ff4556ea3216dbabed8b4caad602e9feb34435e9a9c758ad03",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p07.json",
+      "sha256": "0bba4b93495aa0105dfd2604e933866ceb0b1d1aebc84773a843265a69d4d3b7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p08.json",
+      "sha256": "416b75cdfa0916dc78516deec2246af81de77b92d8467bb1ee3280114acb923c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2022_p09.json",
+      "sha256": "5a4d01f11ed5c0d427543b46270d0a5161f1f05ebf3219de687972f112c77db4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p01.json",
+      "sha256": "cd099f2a860c8bddd5e75a1cbc811f30a8f56f2e50eaf133b0f638831d9d8d9f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p02.json",
+      "sha256": "c654984612641b47ef468b2903a0583fcba680676d941262cdd3e27be5230cc6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p03.json",
+      "sha256": "2f4691928113151a124b7bc015b358ff313e9c674fc4794b792aa8c553a97cf7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p04.json",
+      "sha256": "4954f5cad46448ba1664e1c9290da5496accc1c2f95d037981ddc6cdb09e6ea6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p05.json",
+      "sha256": "151e46c45b7e4f88b4b37b9177a933deb9854860530acdf880d5aee433e0069e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p06.json",
+      "sha256": "f4bdda92bfd7f4acc42ef6856e905e6362405e4d05f951f9f60284fca4bbb002",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p07.json",
+      "sha256": "d1928ed15756ca39f33958bb5320df27e07c4dfaa1b9e564f1aaa571e6dba0ad",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p08.json",
+      "sha256": "34ead92bd91bf810af15048a39bcb23faabf98c570632f889aa8502914bc7ce4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2023_p09.json",
+      "sha256": "8780081ac01227c0996d02e00606bf364488f659d5f529b354dc1d005fc808e4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p01.json",
+      "sha256": "25058202795b10cb2ce64a1a72819070206c367b6192b463d3c97b4f08f47dc7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p02.json",
+      "sha256": "00176c7db9a210ad0d4c406a4b2c61c12ed16d1aae398a68c207afab716a6163",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p03.json",
+      "sha256": "c76e283c9e57c570e8d107c3bcef27d55c2ff7806be5a4c01812b5ffe52c1d1f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p04.json",
+      "sha256": "b04fb0654a984e383001e67e05ef1a01ab2d3a89bc4a40b3873e463f46c4aa5b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p05.json",
+      "sha256": "34c1245d5854f5f79925f54a00ebd519c31f564da592741449a8660b4006e78e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p06.json",
+      "sha256": "883770a793b4335f6bc36e60af315b57ddf87af52446244f19b04a3779dbfcdd",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p07.json",
+      "sha256": "aed0adcc05d36498d13c779eb1d6e30c9cf335530de857081d98c3f6fd4f9d2a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p08.json",
+      "sha256": "90c4536ea62f238b7151a5a15683ce37931bcedf383b240f3dbd0582c21de8f8",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2024_p09.json",
+      "sha256": "4e9fa2d2a04642a8a68163d4b84adcfe9ccc746f96407f2f3385905f9bf15103",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p01.json",
+      "sha256": "5a51ef8b2332db0b6d1fd4a84270d9846f34c943518a51097a5d83c4aac95005",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p02.json",
+      "sha256": "df7252278f0dae19f80fe83c0f4da3c37d795c3ba8861d2d6c5a83ea4dc8c04b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p03.json",
+      "sha256": "a4917b698f760a7dff0f98f3b952584d64a33f036ca30d4673b13e16a03239ba",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p04.json",
+      "sha256": "e26e407910a36d070bda36b44e50f1f8c668100c70c0b23e53666c1f81c7d233",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p05.json",
+      "sha256": "54eeaea2b10e237ab929923826bdf8636812ea761bd2e20289fdd0281ad2033d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p06.json",
+      "sha256": "29a3c594e84ce2fc31351b63daa8eb1d413b402b0b4771127d8ff3c65b2e3020",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p07.json",
+      "sha256": "542c5a9ed091b3823a530f8b6d9f60173a618bfb68ba26f2fd1bbe8417676765",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p08.json",
+      "sha256": "2f74596c0ddf2fc900499763531b5dae94d92ff750290f3de73934ee32309d2c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/REE/2025_p09.json",
+      "sha256": "50b3cd1522a8a43f6b3cc6163862b4008d98b9fcc303301c5938dc670813c906",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=REE&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p01.json",
+      "sha256": "d94e2fdcfc5279359389c18c7fbce50ea5b656f999f454f47e2746a7ef8a7ae2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p02.json",
+      "sha256": "71503f66ee1baa663af54ffaa8ad8016ea5a721e525a24a35bf696cc991d6e22",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p03.json",
+      "sha256": "8b505247e726e8b9bb92d0aac1fc0e13d1107ab75afe4048972e5fab59c52aea",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p04.json",
+      "sha256": "352872b7f4e52e1fb414681be17210d04fe32754f816264b227094c66eb6bea3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p05.json",
+      "sha256": "1c49c12f71ac9da2d9eeda37ea34c652880701e8e9fb318b7cedaba9ec0097aa",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p06.json",
+      "sha256": "d2d5903037a0969fb40a749a69c3d7e07ad32756341320cc1e54c20d4dc23832",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p07.json",
+      "sha256": "01d4f77e07be768cb367ddd50dfbed35ddbc7433762f8f6df86e651eee8ad530",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p08.json",
+      "sha256": "89c728301571ac2a6795aaf06b7b4ddec6bfdf6bcfeabd9918a05f300e8ccad2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2022_p09.json",
+      "sha256": "64714638d8f39c8c2df0b00fefda5a5d6ca40b0b4cf8449ffa06849b2e6edd5d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p01.json",
+      "sha256": "cdfd48c21a3525fd9c775c076f5c80f193463edfd891fb961adf2a24a53bb8c3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p02.json",
+      "sha256": "86958d18b4f89c959b52e695228da72f9b400675fbf8f14b98c2d99ed2e0d472",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p03.json",
+      "sha256": "86440b20b536300c1c8fbefcb52dd2227d373b1dbbc34799320a58e804db4b4f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p04.json",
+      "sha256": "e607ef79edd189c807c57f921ce6d83ff7a70066ec5110fdc6891582d39845e3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p05.json",
+      "sha256": "45d20b120e4cf7db62e20d3c24868d90be38548169220102d4cf37851a2a2a51",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p06.json",
+      "sha256": "a53cc7c7f3b33f6dcc6b399eaec4450f9bbd5dda3838926606e181c06211bdac",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p07.json",
+      "sha256": "b402bf9d2b6291cbce7a2db3418de78403597577ad6b9c74bfd1630b4b43a07c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p08.json",
+      "sha256": "1c9e36042068967f82250768ac4988f4e9a5831fe04be0765e0a28ea72f28848",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2023_p09.json",
+      "sha256": "653234f810654eb30211c8a0c099d8c043e98ae301f2b44059a77624461500c7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p01.json",
+      "sha256": "b9aa105c175fa041d3302ef37c35425db097490d3e5a0f49d25b72ed89dc7d55",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p02.json",
+      "sha256": "e3d6e3ef2445a810872196d79c8234344e3dfa7b6b24f062ba219eb008d206b3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p03.json",
+      "sha256": "cbdccdb8f5680387195e339b85c6b532f414f70311d50b7a2ebc59ccbe7a6b88",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p04.json",
+      "sha256": "95fb982309c1f4c7d63d2f919fc50e62737d372dbbdae90f8fc89a67faff807e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p05.json",
+      "sha256": "6800e5d89d6715d91d66af2d8368595b7bfd804323a9191bac0dd9c2c75e0fb4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p06.json",
+      "sha256": "99ac150ed1f3871b5f0e6bd6af17a84560f88f1322b31d3651076607ff19d631",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p07.json",
+      "sha256": "1d5c8b73f51a3746b3d184a347c3eada5fdcb80fb94ae72d8d761184f5c61eb1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p08.json",
+      "sha256": "0b50226e811fd39ba49a05d5fb65f3d08755b799bfbf1b711bcb311cb08947ef",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2024_p09.json",
+      "sha256": "c33d76f7fe6ef9272744295a5b69f1ffc54c8ace91b652576cb0595cce0a949c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p01.json",
+      "sha256": "bacdea9ea861abf8ea29850918482bac03832f3d7d81afba86a161896ff86df4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p02.json",
+      "sha256": "9f58540a5991948b970318db7939447b6dad25734e7a01faae5fcf9cf30aa420",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p03.json",
+      "sha256": "74498b9f6e1c4f3820cedc15c48017b3405be387969ae149abf48ed2dddc3177",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p04.json",
+      "sha256": "b1aded4573b46a90da33155f475335c0a44f2a39501f2b26f7c4d5ac72c48d2d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p05.json",
+      "sha256": "3323fc0fbbf76d0a67e26aec8b5f888785fc27b470bb50fbf4a43b79cfb5d00c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p06.json",
+      "sha256": "7991aa109bcbf3be3d5b3722703777af3794072c052294410beaf0215962c525",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p07.json",
+      "sha256": "4be3907cc8f556f3b937ba9cfc3c6bb64c895dc670fa2475d0024b59aaa8dee8",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p08.json",
+      "sha256": "b883f444ddb27a49f33e7362dec89f2aed59d4227352cd126e81fe8467e71ca9",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GAS/2025_p09.json",
+      "sha256": "d15d1676836de29aa455175417840a4dc3dbb2b517720411955fdcff848ecf3f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GAS&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p01.json",
+      "sha256": "af894fc3846ddfe202d3b9e6359845f553c8c6e12862abcea2666a2e811170e4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p02.json",
+      "sha256": "1028bc5b7fd4ea082ec7509c7f1ec1139d3e8b6b7870e1815456358dc0c44fa1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p03.json",
+      "sha256": "7e0c8557813915f54bbfe00013e9a08ee8691c28b138f68f8cfade030a026486",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p04.json",
+      "sha256": "6f616fb32bd7d2719759602dea70416631f4545942685e0d949c10c899fe3eca",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p05.json",
+      "sha256": "4fc960efbb0b7b22a87aca04489880f3e4a556df8aae781a28e7f798858e0d6c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p06.json",
+      "sha256": "09229fbb6a7e21ae47fec10648bd3a2b8d69ed8ba28b4e2be3118d830d921cfa",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p07.json",
+      "sha256": "f74f299e933d519af841481c06f2e9ff0288e29ea00b925e2eb5552f46612886",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p08.json",
+      "sha256": "1af47b3ca5f3beea6ffde9cf5ce85fb4c057653b4d6e2cd81a2b16a75c70feb7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2022_p09.json",
+      "sha256": "b5225415f7dba4564999d8839b3d9d8bd51211e50e66f7c1e84b968e6cfe61d3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p01.json",
+      "sha256": "3bf44f49593e4c4fbb647703d575a0304d2a37c7ec8fe34571f5130899aefadd",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p02.json",
+      "sha256": "05b3be6a9904bcb5482261b65def59e96e0979a1dfd6c126e6e575841681acd2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p03.json",
+      "sha256": "dd0e525f35204a1763096809bcc568e2a0c03c791fbe1cee5b708f0e15768be1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p04.json",
+      "sha256": "d3d165e4cc24442f580e5bfcd02e711abbaa945621b6c5ad5e48fa844ac8a041",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p05.json",
+      "sha256": "6ade23fa3d47985836c5fc82fa2823b74efda4135b1ca5b4dbf45098053f2980",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p06.json",
+      "sha256": "337f29c7eb1f971838abdcc2dcf037861993fb17a0014b390b28d7a27a5ea7cf",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p07.json",
+      "sha256": "afda26cf8c662cc29072fe09441f9e1c3b07359c4533211995196a540f6201e3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p08.json",
+      "sha256": "cdf66b563e08c57ccb34f82fd4075c48a8ccdd7cac6bd123d3cf37af0b1a5ce6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2023_p09.json",
+      "sha256": "bd8bdaf8124431a73a570c09694c151fc7c77d3fe2296873407e2b69b1c9c6ba",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p01.json",
+      "sha256": "b92b27c4ec5b913ba466faf0aa371f3b9f22105d98dc118471d3a9b47b7f24b6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p02.json",
+      "sha256": "7f70f8911e909711475d622ce0d8adf7353f51eca4851e969c16cd9cbe02ec14",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p03.json",
+      "sha256": "637d2c42b8141763ad0fd43b2112381703c38570d15bcad7349c0640db1d8a04",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p04.json",
+      "sha256": "3803a76f1f2e0b7d2b26e508c2bb4a86795cead5cd0244138d546761bc255920",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p05.json",
+      "sha256": "086301ff251188ebf1e4f9eb92c964189c685ec20e098360cebf8620be434ece",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p06.json",
+      "sha256": "a18a025630fdef221439c187f144da4f10821ab737a35af7df8e3511e35d72f4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p07.json",
+      "sha256": "26ff65dc5e63f64b9f834840b8225e0c253ac4f4643bfa2c99d3bdf2a1752b31",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p08.json",
+      "sha256": "421adaa0ff1cbf0fa5aa9c85799e129f915d7052d4c90f76729bcbd9709d0f23",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2024_p09.json",
+      "sha256": "3e8a5ce53fd223d485f8c9fcdb24a89178b9dd17728b628d8b9a5415fde4e4cd",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p01.json",
+      "sha256": "17ae0169dc513c3ef2ecd8099c12d5da09b5082ced16f11ac168b90ce91837d2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p02.json",
+      "sha256": "1b7de03f77b7b668fccf7d0f2d4c4fba178f0255e8801baa8e4f9c89a6bb57b1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p03.json",
+      "sha256": "a5b6c94c9c9708d8380624cce3b8e0f478ec051187900fda954c1642d8aeafcb",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p04.json",
+      "sha256": "54e67666652a6655436b9929494bc6d3a86a591fcaa9e1b20397c8465311bbca",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p05.json",
+      "sha256": "8cc2985fb025867a01a43f22e0e55b1a8d9a0f89406c82debef81355dbedefe7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p06.json",
+      "sha256": "0e1cb8ce01f6aba87673ef08604c1748afea5abf0588e479f29220f80a08547a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p07.json",
+      "sha256": "db0ce83054ac863314d6de4f99185cf25c4b0ace551f1f07a740878bb84dcd50",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p08.json",
+      "sha256": "66402c681405a45feb8802baa37a5bee76e95df2fa076f8abf37ad1b50c79393",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/DGC/2025_p09.json",
+      "sha256": "23bf895520c2151a19cdb6e371f65b9da69a4ad93610f8b387b7327a8b52a531",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=DGC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p01.json",
+      "sha256": "4757b3509dc604629d60b5b84393ecd4317669018879f60cf1f0185623a8a952",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p02.json",
+      "sha256": "c79705f550b344a43bcfb76cf317d833f93f8575805f8f00b1be870f35540bc0",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p03.json",
+      "sha256": "f82667214638b697a0bdc7975f0286467dfb1ae6abf2b4c11292ccbfb672e44d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p04.json",
+      "sha256": "3819cec2f4581fbc0fd435d37677b72b9b2149bf6ea22e4981f97dd3495a4b80",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p05.json",
+      "sha256": "b99dc2fb14910793b45d74155ac339e6ddd34f0df3834eb680260e20cd3a00e6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p06.json",
+      "sha256": "0e5a1fe1d5d521b520e8e11540960f8d730ddfe6b04f71d007eccc3b1ce9db6e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p07.json",
+      "sha256": "e494ac3dc2c2fa6225a1d1d91c3b452371bd1133994984902ea2726123eb678a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p08.json",
+      "sha256": "3d5a46a6179d545eb24f64ed448e519eade4f10049bf183d28aea0f6a2c04e49",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2022_p09.json",
+      "sha256": "48353b884a2b5b6422499b2b3b685f75dee21908a7db9441b07f718a2533badf",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p01.json",
+      "sha256": "8b1347bd460f85a46a3af545e42d9fb61dbdb9551f2afb5d8df5c9639e0b8640",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p02.json",
+      "sha256": "58f1accea74268cef45398f092d3d99fcfcb1a2353de8eef5b1ad47c0b25a9a2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p03.json",
+      "sha256": "cd06ecba79f7ccb66c4a185fc5927ea0cb30ed112369e207e9a7034f5c77ec3f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p04.json",
+      "sha256": "4f906f92a22b0b2313cd302b0aa0280e27a93316c2b68039d203fe130de422c7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p05.json",
+      "sha256": "f3a04932d89c1d1ba37db25d95e3917248fdc5189c128bb4ed2a893038348d0d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p06.json",
+      "sha256": "ac134dc4b29acfc2f48361706cf34e439b7d6ab5c97d104d20ac4b99d016c35d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p07.json",
+      "sha256": "32f39e57b7b18e3641d132835ab4774522010f772ac5a2dd78818a59ed1c8a7b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p08.json",
+      "sha256": "505ef0582474bdbbce179a2eae5a55213a34de7eb70082545c6265284f1b78fe",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2023_p09.json",
+      "sha256": "ee7dbfc946ef383551e877fa141d9e3075faade2f67d4c4f091f0eda6a557f02",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p01.json",
+      "sha256": "d7442208db5835b46ac8a513b05340a8d1aaffa9fa7203d8a3e0e5a5d9974561",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p02.json",
+      "sha256": "f6423f08d28fdea14c4a357c48472bfe815424f20cd93e3a0c3d066712a4628a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p03.json",
+      "sha256": "2c9f4477092809f75deeb17b27e665077858a5970f5e6035270943885e40e862",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p04.json",
+      "sha256": "8d31370a40e5155959f8dcfaa8ae22911de2b6ac3a642a844af4f4dcb08b4839",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p05.json",
+      "sha256": "fd31491a320e8a6a33e5c3a66d5a5a2bb3c95428d962c12271a3a55a58f1a470",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p06.json",
+      "sha256": "cf24ca157c088f7f87e88448d0be4c867b5278721d402bd40dcba178c33b68fd",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p07.json",
+      "sha256": "b186e4decbddd32592267583c75d6b378c5f066387ea98b4c9d26e96459a5f5b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p08.json",
+      "sha256": "d1714c59a0645b3ce017598d26631a1d06f8e12e1f116623693728dd6d74ff66",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2024_p09.json",
+      "sha256": "d668f5d9c3248e940fe25b6fdd1b6e52fa27891cfaae325ebebc00eee617a284",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p01.json",
+      "sha256": "dcceb625a8bd1f303bfaf90a0093ace2d623b2b4c871690c4b1fc4dc41d4833f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p02.json",
+      "sha256": "3f188764e1fef456e93b08921656fd7a413748bc0ac0c2701d8070c0221a2d80",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p03.json",
+      "sha256": "93aa013f1a081df1dae05e6c65c318a0b766dd54dcbac592438658c98fa52483",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p04.json",
+      "sha256": "cc2ea95a93527e08696280f5d811cd86338bf178b206582c3371cb662ed7275b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p05.json",
+      "sha256": "d20e63144c3391af9c8dd766be14878a49642db8d373e5a28e2833a970698926",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p06.json",
+      "sha256": "c9345866605c1ab6f05e54319f02c85e1aee1b201d909b8cf9c418932d69153d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p07.json",
+      "sha256": "8137de027d5b26731b4796ed5846538b30dc53401fd21fffae75eaf69036397f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p08.json",
+      "sha256": "702497203f370cf92c099809ad2bba9c36b8ca3a1b8fc1301a1da095f7640e7a",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/VHC/2025_p09.json",
+      "sha256": "7f291eaecb9b37fac645b698725bd255591f299a81edd95511fa0033221ab7d2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=VHC&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p01.json",
+      "sha256": "165667e7531c428be011d294b2b388fc4cfa874170979bdc052d12feeb3cb8e2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p02.json",
+      "sha256": "29e927e82cbb9e10ccf35722f605b391834039e09220a99b1c7bd4160c4d9f69",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p03.json",
+      "sha256": "cf3ab247b8180ff3b4e57cee7dec7fd41753f71bdb3ef0dd46aff4caf827a8d6",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p04.json",
+      "sha256": "31ce70ac54d02e73d2174190e6ae9589ab1d39ad82d9124374efd1c3d938ec4e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p05.json",
+      "sha256": "a446e7677bc37600cdbb54a6c75b811b56ddd37466ffae7d6845ed88fcbe30f4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p06.json",
+      "sha256": "d8e2fe27bb29baec00466d1c308172e65c32fa21e1b7f5324b6d1ad77b387803",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p07.json",
+      "sha256": "9292bd6a3d39ea8adbe6c5d0f5fa174a69d9f3cea6e0a399248c88fb6132ccec",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p08.json",
+      "sha256": "f4dd1544e6652a5e7d1e9c2a4366c7c89840342fcee23c100281ad342f3d020c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2022_p09.json",
+      "sha256": "f36da2c1c3bcca3954accd29d675eb9085b82546a0ecaea2249eb8b40be7b698",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2022&EndDate=12/31/2022&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p01.json",
+      "sha256": "45bd542c925e6ff059fe1ff7f4deeba27a16d1b56c4d94b80528e99685406a9d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p02.json",
+      "sha256": "3a569c06ded6b0489c62aa857213a395f34f5e1eae880bd5ed73318dc78db0ad",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p03.json",
+      "sha256": "4a56f0f38c5ca9d2ef252795175f9acd015363aa361448d1ed6abf1eedaa1dc3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p04.json",
+      "sha256": "daf7608170cd191674bea2fb5de35821aa8c4ba2b75e8a1b5d6cf6c1f26d08ca",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p05.json",
+      "sha256": "1ec166dfe2a3ff9d50ff5ac996a55068a55918baf14551cc625ce8df91a2c5d4",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p06.json",
+      "sha256": "42946062df3da2c104e2970a594796a591dc58e99643a648c68da474ee076ea9",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p07.json",
+      "sha256": "965aab8c3bd92aeef667679b591085766e54272c7601c4129bbdd9473de8bde5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p08.json",
+      "sha256": "90b6c4cb03be50275a06bfc006a65873e191bfbe3e207568ff5ee8d88f6eda1f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2023_p09.json",
+      "sha256": "6d4a8877bce36c7d0a348248ad1ab3c0d7e9e91e88d757be9a7389e92aaa2001",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2023&EndDate=12/31/2023&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p01.json",
+      "sha256": "14fd79d555b12980cde43c228612cf7eb490866783206ae4bced900c3f1e6e61",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p02.json",
+      "sha256": "967feaddbf1dc66021a27f3d112c0e050a005388f23eeb67a03c603ce7f3078e",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p03.json",
+      "sha256": "523d5378919b3697e25f21f3fc803c9edef0a05842543c55097daa809d26a030",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p04.json",
+      "sha256": "48d14ad7d3cf90fd9db25654f41eb6aae0f1f694ec73c4badccb5ef60ad6a85d",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p05.json",
+      "sha256": "37be028141c8f572be6993924d98f46bb83f8571a0cab436685d0e3f00c377ca",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p06.json",
+      "sha256": "aee3b962ba1b2865101960a38d5d4665e66fc7bb36a3c01da56dde0b20655add",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p07.json",
+      "sha256": "695ebfa45db20d3051ef4da0236a26faf4897934ed5c08b62344b7d4bb176394",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p08.json",
+      "sha256": "695f25ccb5fef2705e855debec792985f21ad8b6020de4d1e41f9f1ddd6ead9f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2024_p09.json",
+      "sha256": "6e39dea33f52a24bc164ce9cfc2bdce9c9b4e46b04f7943f74528b6ad95911b5",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2024&EndDate=12/31/2024&PageIndex=9&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p01.json",
+      "sha256": "3b6ad0c6e81f44f709d29b1957d59a42dd9a54cef50d04859ef43064d8395bb3",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=1&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p02.json",
+      "sha256": "7a376509c7bfb56e03a0b643db69a6a45da200f099d56e26463932743dbcfaf1",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=2&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p03.json",
+      "sha256": "7e518026c180de56745b28bd55fab32736a5cc02ab7fd09658049c76e4640be2",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=3&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p04.json",
+      "sha256": "6471e05942c99a416c73dffd2c8906e3c123acfdca32588d54eff0888b28b0fa",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=4&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p05.json",
+      "sha256": "00a10cbb63ef0bb6a538d86f631bcdabd1ea337aa660c685f7a09baa216124da",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=5&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p06.json",
+      "sha256": "6e169b3ecf319812c9dd3a429a8fbafff1d7c871fba70aa14c80b9b00e581de7",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=6&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p07.json",
+      "sha256": "679f339dbf18de2cf9288c98d1ecff9de833a89593e4bab312ad7a46043a047f",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=7&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p08.json",
+      "sha256": "4e636b43cc245dedc722240bb405d7d132e62670733f6f4e4954c5b7bd55d92c",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=8&PageSize=30"
+    },
+    {
+      "path": "cafef/GMD/2025_p09.json",
+      "sha256": "7f88a7761dee33aec889f3a55cd9e691d27a95809b2633647705fa43da740e5b",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=GMD&StartDate=01/01/2025&EndDate=12/31/2025&PageIndex=9&PageSize=30"
     }
   ],
   "shares": [
@@ -948,6 +3008,240 @@
       "provider": "2089955445",
       "implied_from_bs": "2089955445",
       "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "MWG",
+      "date": "2022-12-31",
+      "provider": "1463376716",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "MWG",
+      "date": "2023-12-31",
+      "provider": "1462398388",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "MWG",
+      "date": "2024-12-31",
+      "provider": "1461484209",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "MWG",
+      "date": "2025-12-31",
+      "provider": "1468456763",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "PNJ",
+      "date": "2022-12-31",
+      "provider": "328002748",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "PNJ",
+      "date": "2023-12-31",
+      "provider": "327999629",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "PNJ",
+      "date": "2024-12-31",
+      "provider": "337905217",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "PNJ",
+      "date": "2025-12-31",
+      "provider": "341149107",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "REE",
+      "date": "2022-12-31",
+      "provider": "355408565",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "REE",
+      "date": "2023-12-31",
+      "provider": "408706345",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "REE",
+      "date": "2024-12-31",
+      "provider": "471013400",
+      "implied_from_bs": "471013400",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "REE",
+      "date": "2025-12-31",
+      "provider": "541648139",
+      "implied_from_bs": "541658139",
+      "check": "CORRECTED_BS"
+    },
+    {
+      "symbol": "GAS",
+      "date": "2022-12-31",
+      "provider": "1913950000",
+      "implied_from_bs": "1913950000",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GAS",
+      "date": "2023-12-31",
+      "provider": "2296740000",
+      "implied_from_bs": "2296739847",
+      "check": "CORRECTED_BS"
+    },
+    {
+      "symbol": "GAS",
+      "date": "2024-12-31",
+      "provider": "2342672919",
+      "implied_from_bs": "2342672919",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GAS",
+      "date": "2025-12-31",
+      "provider": "2412953106",
+      "implied_from_bs": "2412949756",
+      "check": "CORRECTED_BS"
+    },
+    {
+      "symbol": "DGC",
+      "date": "2022-12-31",
+      "provider": "379778413",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "DGC",
+      "date": "2023-12-31",
+      "provider": "379778413",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "DGC",
+      "date": "2024-12-31",
+      "provider": "379778413",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "DGC",
+      "date": "2025-12-31",
+      "provider": "379778413",
+      "implied_from_bs": null,
+      "check": "UNCHECKED"
+    },
+    {
+      "symbol": "VHC",
+      "date": "2022-12-31",
+      "provider": "183376956",
+      "implied_from_bs": "183376956",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "VHC",
+      "date": "2023-12-31",
+      "provider": "187044495",
+      "implied_from_bs": "187044495",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "VHC",
+      "date": "2024-12-31",
+      "provider": "224453394",
+      "implied_from_bs": "224453159",
+      "check": "CORRECTED_BS"
+    },
+    {
+      "symbol": "VHC",
+      "date": "2025-12-31",
+      "provider": "224453159",
+      "implied_from_bs": "224453159",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GMD",
+      "date": "2022-12-31",
+      "provider": "301377957",
+      "implied_from_bs": "301377957",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GMD",
+      "date": "2023-12-31",
+      "provider": "305898557",
+      "implied_from_bs": "305898557",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GMD",
+      "date": "2024-12-31",
+      "provider": "413982609",
+      "implied_from_bs": "413982609",
+      "check": "MATCHED_BS"
+    },
+    {
+      "symbol": "GMD",
+      "date": "2025-12-31",
+      "provider": "426495109",
+      "implied_from_bs": "426495109",
+      "check": "MATCHED_BS"
+    }
+  ],
+  "share_count_corrections": [
+    {
+      "symbol": "REE",
+      "date": "2025-12-31",
+      "provider_value": "541648139",
+      "accepted_value": "541658139",
+      "delta": "10000",
+      "issuer_sha256": "548fe6d49ac934d698625f9ce7f597b2de88bbb800f3e1a896937407ced58e38",
+      "page": 11
+    },
+    {
+      "symbol": "GAS",
+      "date": "2023-12-31",
+      "provider_value": "2296740000",
+      "accepted_value": "2296739847",
+      "delta": "-153",
+      "issuer_sha256": "4ff577a5577910cc6f21b6a08d7507632f97936b0329e9fa90f9edd216c88f04",
+      "page": 11
+    },
+    {
+      "symbol": "GAS",
+      "date": "2025-12-31",
+      "provider_value": "2412953106",
+      "accepted_value": "2412949756",
+      "delta": "-3350",
+      "issuer_sha256": "fd3d1f4db3dc391f965a638991f0cb05cc009d60dc3c56141fce161f5e2147a2",
+      "page": 10
+    },
+    {
+      "symbol": "VHC",
+      "date": "2024-12-31",
+      "provider_value": "224453394",
+      "accepted_value": "224453159",
+      "delta": "-235",
+      "issuer_sha256": "00629dd42ea6c9d31cc81b1bc56e59e39056753d5cc61cfba78fe5e620667850",
+      "page": 9
     }
   ],
   "capital_corrections": [
@@ -956,6 +3250,7 @@
   "review_notes": [
     "VNM 2025: CafeF reports 429 = 0 and its 400 equals equity attributable to the parent (30,685,382,906,886). The audited balance sheet (page 9) shows 429 = 3,797,632,379,221 and total equity 34,483,015,286,107, consistent with correction CORR-VNM-2025-EQUITY-FULLREVIEW of the financial seed. A correction is recorded for 429.",
     "VNM 2022: CafeF leaves 411a = 0 while 411 = 20,899,554,450,000 and 411b = 0; the mapping takes 411 when 411a is empty and 411b is zero, so no correction is needed.",
-    "No issuer balance sheet shows a 415 (treasury shares) line for 2022-2025; FPT 2025 annual report also states 0 treasury shares."
+    "FPT, HPG, VNM: no issuer balance sheet shows a 415 (treasury shares) line for 2022-2025; FPT 2025 annual report also states 0 treasury shares.",
+    "2026-11-29 expansion (MWG PNJ REE GAS DGC VHC GMD): values transcribed from the signed audited consolidated balance sheets (scans, Vietstock disclosure copies) on 2026-11-29 by Claude automated review; see data/expansion_verified/capital_observations.json. PNJ 2022-2023 shows only line 411 (no 411a split). Treasury shares (415) are stored as positive cost; absent lines are 0."
   ]
 }

@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
-export const SYMBOLS = ['FPT', 'HPG', 'VNM'] as const;
+export const SYMBOLS = ['FPT', 'HPG', 'VNM', 'MWG', 'PNJ', 'REE', 'GAS', 'DGC', 'VHC', 'GMD'] as const;
 export type Symbol = (typeof SYMBOLS)[number];
 
 /** Price history window. 2022 is the warm-up year for 52-week / 200-session windows. */

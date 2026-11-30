@@ -1,5 +1,5 @@
 {
-  "review_version": "capital-review/1.0.0",
+  "review_version": "capital-review/1.1.0",
   "reviewed_by": "Claude automated PDF review (text layer + rendered page images)",
   "reviewed_at": "2026-11-08T09:45:00.000+07:00",
   "human_approval": false,
@@ -15,7 +15,21 @@
     "HPG-2023": { "sha256": "9d91d1c9915c9206f20834aa07b3349fb774794a4b0c847dbc442ad264578f0a", "source_code": "HPG_IR" },
     "HPG-2025": { "sha256": "f38c5f75becf7d3f145d27183eec81f119fd4f75e378b983a2763ddc3f7e0c07", "source_code": "HPG_IR" },
     "VNM-2023": { "sha256": "7cdcebe4a0be8875288460d094b7c708b1d92a1de04e19d3949c0e4ab6c60cb1", "source_code": "VNM_IR" },
-    "VNM-2025": { "sha256": "ee996ffcb87f0699a59c20b102082666f6716fcf9be8ee314ad2de055f79c940", "source_code": "VNM_IR" }
+    "VNM-2025": { "sha256": "ee996ffcb87f0699a59c20b102082666f6716fcf9be8ee314ad2de055f79c940", "source_code": "VNM_IR" },
+    "DGC-2023": { "sha256": "37e3722d914c89dd9841333e67f5380ff5a20176f18340db1aba8e9ff3a1f75d", "source_code": "DGC_IR" },
+    "DGC-2025": { "sha256": "db425b83fdebee6aec491d4bf17ae7ef1dd4c0802ff16571783adc1180ccc439", "source_code": "DGC_IR" },
+    "GAS-2023": { "sha256": "4ff577a5577910cc6f21b6a08d7507632f97936b0329e9fa90f9edd216c88f04", "source_code": "GAS_IR" },
+    "GAS-2025": { "sha256": "fd3d1f4db3dc391f965a638991f0cb05cc009d60dc3c56141fce161f5e2147a2", "source_code": "GAS_IR" },
+    "GMD-2023": { "sha256": "3b67ff2b3ea4c1078591489aed9ae6e03bf408abe4b7fd6b7b7d17aab7b091d8", "source_code": "GMD_IR" },
+    "GMD-2025": { "sha256": "fcb5cb9d53b0852f5641fc731b73017e812304a88208b06ed9afb8ac73b2a6b4", "source_code": "GMD_IR" },
+    "MWG-2023": { "sha256": "4a58317999c0b5f562e5b995ae837cb54f1d2e7fab8c833de4e1344d045b5c3e", "source_code": "MWG_IR" },
+    "MWG-2025": { "sha256": "0cddb924430d11113fa3b790f6ac64c52ea9d9944a156ebaf22be9f988bf511a", "source_code": "MWG_IR" },
+    "PNJ-2023": { "sha256": "398882fa28a4b2598760e49b13ae990af1d4d7c660c225652340d56359d2ddd4", "source_code": "PNJ_IR" },
+    "PNJ-2025": { "sha256": "dfd99a3db19e8e39dbea378b8bea126cc14e7d683741b364e1b5b4e22331db54", "source_code": "PNJ_IR" },
+    "REE-2023": { "sha256": "d6f76a2ba31fd1f2861b223a6e90e2f4cdb2cf9453a4b9cd4a81b2cb17ba1f7f", "source_code": "REE_IR" },
+    "REE-2025": { "sha256": "548fe6d49ac934d698625f9ce7f597b2de88bbb800f3e1a896937407ced58e38", "source_code": "REE_IR" },
+    "VHC-2023": { "sha256": "ec4cbcb989c08be884b278d763faf98a4ded6076c330777adb639b38468853bc", "source_code": "VHC_IR" },
+    "VHC-2025": { "sha256": "00629dd42ea6c9d31cc81b1bc56e59e39056753d5cc61cfba78fe5e620667850", "source_code": "VHC_IR" }
   },
   "observations": [
     { "symbol": "FPT", "year": 2022, "document": "FPT-2023", "column": "COMPARATIVE", "share_capital": "10970265720000", "share_capital_page": 149, "treasury_shares": "0", "non_controlling_interest": "4309656273198", "nci_page": 149 },
@@ -29,11 +43,43 @@
     { "symbol": "VNM", "year": 2022, "document": "VNM-2023", "column": "COMPARATIVE", "share_capital": "20899554450000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "2967467051304", "nci_page": 9 },
     { "symbol": "VNM", "year": 2023, "document": "VNM-2023", "column": "CURRENT", "share_capital": "20899554450000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "3328929059319", "nci_page": 9 },
     { "symbol": "VNM", "year": 2024, "document": "VNM-2025", "column": "COMPARATIVE", "share_capital": "20899554450000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "3895583288658", "nci_page": 9 },
-    { "symbol": "VNM", "year": 2025, "document": "VNM-2025", "column": "CURRENT", "share_capital": "20899554450000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "3797632379221", "nci_page": 9 }
+    { "symbol": "VNM", "year": 2025, "document": "VNM-2025", "column": "CURRENT", "share_capital": "20899554450000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "3797632379221", "nci_page": 9 },
+    { "symbol": "DGC", "year": 2022, "document": "DGC-2023", "column": "COMPARATIVE", "share_capital": "3797792860000", "share_capital_page": 8, "treasury_shares": "8730000", "non_controlling_interest": "382447457563", "nci_page": 8 },
+    { "symbol": "DGC", "year": 2023, "document": "DGC-2023", "column": "CURRENT", "share_capital": "3797792860000", "share_capital_page": 8, "treasury_shares": "8730000", "non_controlling_interest": "330299347510", "nci_page": 8 },
+    { "symbol": "DGC", "year": 2024, "document": "DGC-2025", "column": "COMPARATIVE", "share_capital": "3797792860000", "share_capital_page": 10, "treasury_shares": "8730000", "non_controlling_interest": "343061823287", "nci_page": 10 },
+    { "symbol": "DGC", "year": 2025, "document": "DGC-2025", "column": "CURRENT", "share_capital": "3797792860000", "share_capital_page": 10, "treasury_shares": "8730000", "non_controlling_interest": "344226960007", "nci_page": 10 },
+    { "symbol": "GAS", "year": 2022, "document": "GAS-2023", "column": "COMPARATIVE", "share_capital": "19139500000000", "share_capital_page": 11, "treasury_shares": "0", "non_controlling_interest": "1315888895212", "nci_page": 11 },
+    { "symbol": "GAS", "year": 2023, "document": "GAS-2023", "column": "CURRENT", "share_capital": "22967398470000", "share_capital_page": 11, "treasury_shares": "0", "non_controlling_interest": "1249889464218", "nci_page": 11 },
+    { "symbol": "GAS", "year": 2024, "document": "GAS-2025", "column": "COMPARATIVE", "share_capital": "23426729190000", "share_capital_page": 10, "treasury_shares": "0", "non_controlling_interest": "1323213381181", "nci_page": 10 },
+    { "symbol": "GAS", "year": 2025, "document": "GAS-2025", "column": "CURRENT", "share_capital": "24129497560000", "share_capital_page": 10, "treasury_shares": "0", "non_controlling_interest": "1358410438814", "nci_page": 10 },
+    { "symbol": "GMD", "year": 2022, "document": "GMD-2023", "column": "COMPARATIVE", "share_capital": "3013779570000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "1021703565834", "nci_page": 9 },
+    { "symbol": "GMD", "year": 2023, "document": "GMD-2023", "column": "CURRENT", "share_capital": "3058985570000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "1151888665342", "nci_page": 9 },
+    { "symbol": "GMD", "year": 2024, "document": "GMD-2025", "column": "COMPARATIVE", "share_capital": "4139826090000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "1390036816744", "nci_page": 9 },
+    { "symbol": "GMD", "year": 2025, "document": "GMD-2025", "column": "CURRENT", "share_capital": "4264951090000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "1778426741259", "nci_page": 9 },
+    { "symbol": "MWG", "year": 2022, "document": "MWG-2023", "column": "COMPARATIVE", "share_capital": "14638792800000", "share_capital_page": 8, "treasury_shares": "5025640000", "non_controlling_interest": "14508097130", "nci_page": 8 },
+    { "symbol": "MWG", "year": 2023, "document": "MWG-2023", "column": "CURRENT", "share_capital": "14633767160000", "share_capital_page": 8, "treasury_shares": "9783280000", "non_controlling_interest": "13401030472", "nci_page": 8 },
+    { "symbol": "MWG", "year": 2024, "document": "MWG-2025", "column": "COMPARATIVE", "share_capital": "14622441770000", "share_capital_page": 8, "treasury_shares": "7599680000", "non_controlling_interest": "364020651398", "nci_page": 8 },
+    { "symbol": "MWG", "year": 2025, "document": "MWG-2025", "column": "CURRENT", "share_capital": "14696931770000", "share_capital_page": 8, "treasury_shares": "12364140000", "non_controlling_interest": "576350988478", "nci_page": 8 },
+    { "symbol": "PNJ", "year": 2022, "document": "PNJ-2023", "column": "COMPARATIVE", "share_capital": "2461716200000", "share_capital_page": 9, "treasury_shares": "3384090000", "non_controlling_interest": "0", "nci_page": 9 },
+    { "symbol": "PNJ", "year": 2023, "document": "PNJ-2023", "column": "CURRENT", "share_capital": "3281691880000", "share_capital_page": 9, "treasury_shares": "3384090000", "non_controlling_interest": "0", "nci_page": 9 },
+    { "symbol": "PNJ", "year": 2024, "document": "PNJ-2025", "column": "COMPARATIVE", "share_capital": "3380747760000", "share_capital_page": 9, "treasury_shares": "3384090000", "non_controlling_interest": "0", "nci_page": 9 },
+    { "symbol": "PNJ", "year": 2025, "document": "PNJ-2025", "column": "CURRENT", "share_capital": "3413186660000", "share_capital_page": 9, "treasury_shares": "3384090000", "non_controlling_interest": "0", "nci_page": 9 },
+    { "symbol": "REE", "year": 2022, "document": "REE-2023", "column": "COMPARATIVE", "share_capital": "3564104840000", "share_capital_page": 13, "treasury_shares": "47622230162", "non_controlling_interest": "3697421830798", "nci_page": 13 },
+    { "symbol": "REE", "year": 2023, "document": "REE-2023", "column": "CURRENT", "share_capital": "4097142600000", "share_capital_page": 13, "treasury_shares": "47622230162", "non_controlling_interest": "3452035366916", "nci_page": 13 },
+    { "symbol": "REE", "year": 2024, "document": "REE-2025", "column": "COMPARATIVE", "share_capital": "4710134000000", "share_capital_page": 11, "treasury_shares": "0", "non_controlling_interest": "3554691280888", "nci_page": 11 },
+    { "symbol": "REE", "year": 2025, "document": "REE-2025", "column": "CURRENT", "share_capital": "5416581390000", "share_capital_page": 11, "treasury_shares": "0", "non_controlling_interest": "3850442994749", "nci_page": 11 },
+    { "symbol": "VHC", "year": 2022, "document": "VHC-2023", "column": "COMPARATIVE", "share_capital": "1833769560000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "170986188998", "nci_page": 9 },
+    { "symbol": "VHC", "year": 2023, "document": "VHC-2023", "column": "CURRENT", "share_capital": "1870444950000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "243526498043", "nci_page": 9 },
+    { "symbol": "VHC", "year": 2024, "document": "VHC-2025", "column": "COMPARATIVE", "share_capital": "2244531590000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "318304930223", "nci_page": 9 },
+    { "symbol": "VHC", "year": 2025, "document": "VHC-2025", "column": "CURRENT", "share_capital": "2244531590000", "share_capital_page": 9, "treasury_shares": "0", "non_controlling_interest": "433886403068", "nci_page": 9 }
   ],
   "notes": [
     "VNM 2025: CafeF reports 429 = 0 and its 400 equals equity attributable to the parent (30,685,382,906,886). The audited balance sheet (page 9) shows 429 = 3,797,632,379,221 and total equity 34,483,015,286,107, consistent with correction CORR-VNM-2025-EQUITY-FULLREVIEW of the financial seed. A correction is recorded for 429.",
     "VNM 2022: CafeF leaves 411a = 0 while 411 = 20,899,554,450,000 and 411b = 0; the mapping takes 411 when 411a is empty and 411b is zero, so no correction is needed.",
-    "No issuer balance sheet shows a 415 (treasury shares) line for 2022-2025; FPT 2025 annual report also states 0 treasury shares."
+    "FPT, HPG, VNM: no issuer balance sheet shows a 415 (treasury shares) line for 2022-2025; FPT 2025 annual report also states 0 treasury shares.",
+    "2026-11-29 expansion (MWG PNJ REE GAS DGC VHC GMD): values transcribed from the signed audited consolidated balance sheets (scans, Vietstock disclosure copies) on 2026-11-29 by Claude automated review; see data/expansion_verified/capital_observations.json. PNJ 2022-2023 shows only line 411 (no 411a split). Treasury shares (415) are stored as positive cost; absent lines are 0."
+  ],
+  "reviews": [
+    { "version": "capital-review/1.1.0", "reviewed_by": "Claude automated review (scan transcription)", "reviewed_at": "2026-11-29T23:14:01.000+07:00", "scope": "MWG PNJ REE GAS DGC VHC GMD FY2022-2025" }
   ]
 }

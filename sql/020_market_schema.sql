@@ -164,11 +164,16 @@ CREATE TABLE IF NOT EXISTS share_counts (
   batch_id NUMBER(19) NOT NULL,
   artifact_id NUMBER(19) NOT NULL,
   reconciliation_status VARCHAR2(12 CHAR) NOT NULL,
+  provider_shares NUMBER(19),
+  correction_reason VARCHAR2(1000 CHAR),
   CONSTRAINT share_counts_pk PRIMARY KEY (share_count_id),
   CONSTRAINT share_counts_u1 UNIQUE (security_id, batch_id, effective_date),
   CONSTRAINT share_counts_c1 CHECK (shares_outstanding > 0),
   CONSTRAINT share_counts_c2 CHECK (effective_date = TRUNC(effective_date)),
-  CONSTRAINT share_counts_c3 CHECK (reconciliation_status IN ('MATCHED_BS','NOT_YEAR_END','UNCHECKED')),
+  CONSTRAINT share_counts_c3 CHECK (reconciliation_status IN ('MATCHED_BS','CORRECTED_BS','NOT_YEAR_END','UNCHECKED')),
+  CONSTRAINT share_counts_c4 CHECK ((reconciliation_status <> 'CORRECTED_BS' AND provider_shares IS NULL AND correction_reason IS NULL)
+    OR (reconciliation_status = 'CORRECTED_BS' AND provider_shares > 0 AND provider_shares <> shares_outstanding
+        AND correction_reason IS NOT NULL)),
   CONSTRAINT share_counts_f1 FOREIGN KEY (security_id) REFERENCES securities (security_id),
   CONSTRAINT share_counts_f2 FOREIGN KEY (batch_id) REFERENCES etl_batches (batch_id),
   CONSTRAINT share_counts_f3 FOREIGN KEY (artifact_id) REFERENCES source_artifacts (artifact_id)
@@ -176,7 +181,9 @@ CREATE TABLE IF NOT EXISTS share_counts (
 COMMENT ON TABLE share_counts IS 'Số cổ phiếu lưu hành theo ngày hiệu lực, có phiên bản theo đợt nhập';
 COMMENT ON COLUMN share_counts.effective_date IS 'Ngày bắt đầu hiệu lực (ngày báo cáo cuối quý của nguồn)';
 COMMENT ON COLUMN share_counts.shares_outstanding IS 'Số cổ phiếu đang lưu hành';
-COMMENT ON COLUMN share_counts.reconciliation_status IS 'MATCHED_BS: số cuối năm = vốn cổ phần ÷ mệnh giá (đã kiểm khi nhập)';
+COMMENT ON COLUMN share_counts.reconciliation_status IS 'MATCHED_BS: số cuối năm = vốn cổ phần ÷ mệnh giá (đã kiểm khi nhập); CORRECTED_BS: số nhà cung cấp lệch, đã thay bằng số suy ra từ BCĐKT kiểm toán';
+COMMENT ON COLUMN share_counts.provider_shares IS 'Số của nhà cung cấp khi bị hiệu chỉnh (NULL nếu không hiệu chỉnh)';
+COMMENT ON COLUMN share_counts.correction_reason IS 'Lý do và bằng chứng hiệu chỉnh số cổ phiếu cuối năm';
 CREATE INDEX IF NOT EXISTS share_counts_ix2 ON share_counts (batch_id);
 CREATE INDEX IF NOT EXISTS share_counts_ix3 ON share_counts (artifact_id);
 

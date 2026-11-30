@@ -3,7 +3,7 @@
 #
 #   tablespace + owner schema -> sql/ objects -> roles and service accounts (random
 #   passwords) -> seed through the real packages (financial pilot, then market data:
-#   capital items, share counts, daily prices) -> verify 72 metrics and 273 market/valuation
+#   capital items, share counts, daily prices) -> verify 240 metrics and 910 market/valuation
 #   reference values -> optional audit -> write apps/api/.env
 #
 # Runs SQL*Plus as SYSDBA either through `docker exec` into a running container
@@ -114,7 +114,8 @@ log "2/7 schema objects"
 for f in 001_schema.sql 002_integrity_guards.sql 005_financial_import.sql 006_metric_calculation.sql \
          007_metric_guard_hardening.sql 008_read_views.sql 017_performance_tuning.sql 009_etl_api.sql \
          018_app_read_api.sql 019_metric_catalog.sql \
-         020_market_schema.sql 021_market_import.sql 022_market_views.sql 023_screening_v2.sql; do
+         020_market_schema.sql 021_market_import.sql 022_market_views.sql 023_screening_v2.sql \
+         025_registry_scope.sql 026_share_count_corrections.sql; do
   run_file owner "$SQL_DIR/$f"
 done
 errors="$(scalar "SELECT COUNT(*) FROM dba_errors WHERE owner = '$ERP_OWNER'")"
@@ -137,12 +138,12 @@ sed -e "s/__OWNER__/$ERP_OWNER/g" -e "s/__APP_ROLE__/$ERP_APP_ROLE/g" -e "s/__ET
   | run_sql no >/dev/null || die "grants failed"
 log "  ok $ERP_APP_USER ($ERP_APP_ROLE), $ERP_ETL_USER ($ERP_ETL_ROLE)"
 
-log "4/7 seed: 3 companies, 132 reviewed values through pkg_financial_import, 9 metric runs"
+log "4/7 seed: 10 companies, 440 reviewed values through pkg_financial_import, 30 metric runs"
 run_file owner "$SEED_DIR/pilot_seed.sql"
-log "    market data: 36 capital items, 39 share counts, 2,991 sessions through pkg_market_import"
+log "    market data: 120 capital items, 130 share counts, 9,970 sessions through pkg_market_import"
 run_file owner "$SEED_DIR/market_seed.sql"
 
-log "5/7 verify against the verified pilot"
+log "5/7 verify against the verified dataset"
 verify_out="$(run_sql owner <"$SEED_DIR/verify.sql")" || die "verification failed"
 grep '^OK ' <<<"$verify_out" | sed 's/^/[db:install]   /'
 verify_out="$(run_sql owner <"$SEED_DIR/market_verify.sql")" || die "market verification failed"

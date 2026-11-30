@@ -51,7 +51,8 @@ export function planBatches(ds: ReturnType<typeof loadDataset>): BatchPlan[] {
   const shareRows: StageRow[] = ds.shares.map((s, i) => ({
     rowNo: i + 1, kind: 'SHARES', symbol: s.symbol, key: s.effective_date, artifactSha: s.artifact_sha256,
     payload: JSON.stringify({ symbol: s.symbol, effective_date: s.effective_date, shares_outstanding: s.shares_outstanding,
-      artifact_sha256: s.artifact_sha256, bs_check: s.bs_check }),
+      artifact_sha256: s.artifact_sha256, bs_check: s.bs_check,
+      ...(s.provider_shares ? { correction: { provider_value: s.provider_shares, accepted_value: s.shares_outstanding, reason: s.correction_reason } } : {}) }),
   }));
   const corr = new Map<string, Record<string, string>[]>();
   for (const c of ds.corrections) {

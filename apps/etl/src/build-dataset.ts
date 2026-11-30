@@ -8,7 +8,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import {
   CONTRACT, DATASET_DIR, FISCAL_YEARS, MAPPING_CAPITAL, MAPPING_PRICES, MAPPING_SHARES,
-  PRICE_FROM, PRICE_TO, RAW_ROOT, REVIEW_FILE, ROOT, SYMBOLS,
+  PRICE_FROM, PRICE_TO, RAW_ROOT, REVIEW_FILE, ROOT, SYMBOLS, TOLERANCE,
 } from './lib/config.ts';
 import { readJson, sha256, sha256File, toCsv, writeJson, writeText } from './lib/files.ts';
 import {
@@ -71,16 +71,29 @@ function main() {
     const kept = new Set(adj.divergences.filter((d) => d.decision === 'KEEP_PRIMARY').map((d) => `${d.trading_date}|${d.field}`));
     const residual = [...r.raw_mismatches.map((m) => `${m.date}|${m.field}`), ...r.volume_mismatches.map((m) => `${m.date}|volume`)].filter((k) => !kept.has(k));
     if (residual.length) throw new Error(`${s}: residual differences ${residual.join(', ')}`);
-    // Adjusted closes beyond tolerance are only acceptable on sessions where CafeF's own unadjusted data diverged.
+    // Adjusted closes beyond tolerance are acceptable on sessions where CafeF's own unadjusted data diverged,
+    // or where the independent third source (SSI, adjusted) agrees with VNDirect: CafeF then applies a different
+    // adjustment for a corporate action (seen on MWG, DGC, GMD in the 2026-11-29 run). Anything else stops the build.
     const divergentDates = new Set(adj.divergences.map((d) => d.trading_date));
-    const unexplained = r.adjusted_over_tolerance.filter((x) => !divergentDates.has(x.date));
-    if (unexplained.length) throw new Error(`${s}: adjusted close differs beyond tolerance ${JSON.stringify(unexplained)}`);
+    const ssiAdj = new Map(ssi.map((b) => [b.trading_date, b.c]));
+    const byDivergence = r.adjusted_over_tolerance.filter((x) => divergentDates.has(x.date));
+    const bySsi = r.adjusted_over_tolerance.filter((x) => {
+      const t = ssiAdj.get(x.date);
+      return !divergentDates.has(x.date) && t !== undefined && Math.abs(x.primary - t) / x.primary <= TOLERANCE.adjustedRelative;
+    });
+    const unexplained = r.adjusted_over_tolerance.filter((x) => !divergentDates.has(x.date) && !bySsi.includes(x));
+    if (unexplained.length) throw new Error(`${s}: adjusted close differs beyond tolerance ${JSON.stringify(unexplained.slice(0, 20))}`);
     priceCorrections.push(...adj.corrections);
     recon.push({
       symbol: s, primary_sessions: r.primary_sessions, cafef_sessions: r.second_sessions, ssi_sessions: ssi.length, compared_with_cafef: r.compared,
       only_primary_confirmed_by_ssi: confirmed, cafef_divergences_primary_kept: adj.divergences.filter((d) => d.decision === 'KEEP_PRIMARY'),
       primary_corrected: adj.corrections.filter((c) => !c.field.startsWith('adj_')).map((c) => `${c.trading_date} ${c.field} ${c.provider_value} -> ${c.accepted_value}`),
-      adjusted_max_relative_diff: r.adjusted_max_relative_diff, adjusted_over_tolerance_explained: r.adjusted_over_tolerance,
+      adjusted_max_relative_diff: r.adjusted_max_relative_diff, adjusted_over_tolerance_explained: byDivergence,
+      adjusted_cafef_method_differs_ssi_confirms: bySsi.length === 0 ? null : {
+        sessions: bySsi.length, first: bySsi[0].date, last: bySsi[bySsi.length - 1].date,
+        primary_to_cafef_ratio: [Math.min(...bySsi.map((x) => x.primary / x.second)), Math.max(...bySsi.map((x) => x.primary / x.second))],
+        rule: 'VNDirect adjusted close kept: SSI adjusted close within tolerance; CafeF adjustment factor differs',
+      },
     });
     prices.push(...adj.rows.map((row) => ({ ...row, artifact_sha256: pf.sha256 })));
     shares.push(...sh.map((row) => ({ ...row, artifact_sha256: sf.sha256 })));
@@ -125,20 +138,34 @@ function main() {
     }
   }
 
-  // 3. Year-end shares outstanding vs balance-sheet capital / par value.
+  // 3. Year-end shares outstanding vs balance-sheet capital / par value (no treasury shares).
+  //    The audited balance sheet controls the year-end count, as for capital_facts: when the provider differs,
+  //    the count implied by share capital / par is accepted and the provider value + reason are kept
+  //    (share_counts.provider_shares / correction_reason, status CORRECTED_BS, checked again by the database).
   const shareChecks: Record<string, unknown>[] = [];
+  const shareCorrections: Record<string, unknown>[] = [];
   const shareRows = shares.map((r) => {
     const year = Number(r.effective_date.slice(0, 4));
     let check = 'NOT_YEAR_END';
+    let accepted = r.shares_outstanding;
+    let reason: string | null = null;
+    let provider: string | null = null;
     if (r.effective_date.endsWith('-12-31')) {
       const cap = capital.find((c) => c[0] === r.symbol && c[1] === year && c[2] === 'share_capital');
       const tre = capital.find((c) => c[0] === r.symbol && c[1] === year && c[2] === 'treasury_shares');
       const implied = cap && tre ? sharesFromBalanceSheet(BigInt(cap[4] as string), BigInt(tre[4] as string)) : null;
-      check = implied === null ? 'UNCHECKED' : implied === BigInt(r.shares_outstanding) ? 'MATCHED_BS' : 'MISMATCH';
+      check = implied === null ? 'UNCHECKED' : implied === BigInt(r.shares_outstanding) ? 'MATCHED_BS' : 'CORRECTED_BS';
+      if (check === 'CORRECTED_BS' && implied !== null && cap) {
+        provider = r.shares_outstanding;
+        accepted = implied.toString();
+        reason = `VNDirect ${provider} differs from audited balance sheet share capital ${cap[4]} / par 10000 = ${accepted} `
+          + `(no treasury shares; issuer PDF sha256 ${String(cap[7]).slice(0, 16)}, page ${cap[8]}); balance sheet controls the year-end count`;
+        shareCorrections.push({ symbol: r.symbol, date: r.effective_date, provider_value: provider, accepted_value: accepted,
+          delta: (BigInt(accepted) - BigInt(provider)).toString(), issuer_sha256: cap[7], page: cap[8] });
+      }
       shareChecks.push({ symbol: r.symbol, date: r.effective_date, provider: r.shares_outstanding, implied_from_bs: implied?.toString() ?? null, check });
-      if (check === 'MISMATCH') throw new Error(`${r.symbol} ${r.effective_date}: shares ${r.shares_outstanding} vs balance sheet ${implied}`);
     }
-    return [r.symbol, r.effective_date, r.shares_outstanding, r.artifact_sha256, check];
+    return [r.symbol, r.effective_date, accepted, r.artifact_sha256, check, provider, reason];
   });
 
   // 4. Write the dataset.
@@ -148,7 +175,7 @@ function main() {
   );
   const correctionCsv = toCsv(['symbol', 'trading_date', 'field', 'provider_value', 'accepted_value', 'reason', 'evidence'],
     priceCorrections.map((c) => [c.symbol, c.trading_date, c.field, c.provider_value, c.accepted_value, c.reason, c.evidence]));
-  const shareCsv = toCsv(['symbol', 'effective_date', 'shares_outstanding', 'artifact_sha256', 'bs_check'], shareRows);
+  const shareCsv = toCsv(['symbol', 'effective_date', 'shares_outstanding', 'artifact_sha256', 'bs_check', 'provider_shares', 'correction_reason'], shareRows);
   const capitalCsv = toCsv(['symbol', 'fiscal_year', 'item_code', 'provider_value', 'issuer_value', 'comparison', 'provider_sha256',
     'issuer_sha256', 'evidence_page', 'raw_locator', 'source_column', 'correction_reason'], capital);
   const reconciliation = {
@@ -163,7 +190,7 @@ function main() {
     prices: recon,
     ssi_files: file((f) => f.source === 'SSI').map((f) => ({ path: f.path, sha256: f.sha256, url: f.url })),
     cafef_files: file((f) => f.source === 'CAFEF').map((f) => ({ path: f.path, sha256: f.sha256, url: f.url })),
-    shares: shareChecks, capital_corrections: corrections, review_notes: review.notes,
+    shares: shareChecks, share_count_corrections: shareCorrections, capital_corrections: corrections, review_notes: review.notes,
   };
   writeText(join(DATASET_DIR, 'daily_prices.csv'), priceCsv);
   writeText(join(DATASET_DIR, 'share_counts.csv'), shareCsv);

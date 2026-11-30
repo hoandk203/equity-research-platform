@@ -1,7 +1,7 @@
 {
   "contract": "erp-market/1.0.0",
-  "dataset_version": "market-20261108",
-  "raw_run_id": "20261108T024848Z",
+  "dataset_version": "market-20261129",
+  "raw_run_id": "20261129T162458Z",
   "price_from": "2022-01-01",
   "price_to": "2025-12-31",
   "mappings": {
@@ -14,7 +14,7 @@
   "volume": "order-matching shares (nmVolume)",
   "adjusted_basis_note": "Adjusted series as published by VNDirect on the collection date; re-downloading after a corporate action changes it.",
   "review": {
-    "version": "capital-review/1.0.0",
+    "version": "capital-review/1.1.0",
     "reviewed_by": "Claude automated PDF review (text layer + rendered page images)",
     "reviewed_at": "2026-11-08T09:45:00.000+07:00"
   },
@@ -36,6 +36,48 @@
       "sha256": "0be126de2732b8bf9ba1454e01a3192b87a37efa8351fc4bfbea08728cc2ef1c",
       "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=VNM&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
       "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/VNM/balance_1.json"
+    },
+    {
+      "symbol": "MWG",
+      "sha256": "454ced075db22db790052534c93813ea324d0462c373ef9f2283f61918d4cf72",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=MWG&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/MWG/balance_1.json"
+    },
+    {
+      "symbol": "PNJ",
+      "sha256": "90c1e1798d3f6baf1c788fe795b3f4c48241500aedf007317263babc42f24d97",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=PNJ&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/PNJ/balance_1.json"
+    },
+    {
+      "symbol": "REE",
+      "sha256": "9c2619e1ca6b7eba355956243228fa28d3f2fed46e4b85ee3acf3255f37e9ad5",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=REE&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/REE/balance_1.json"
+    },
+    {
+      "symbol": "GAS",
+      "sha256": "470e74b169db0ced549419955a2aaa823bb331bc56a0c8a6ea6c2cd5b4efec1a",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=GAS&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/GAS/balance_1.json"
+    },
+    {
+      "symbol": "DGC",
+      "sha256": "a7d1dc4ef87794be8934bd00dcfed38ece67327574c0112936b6e8897bc050a6",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=DGC&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/DGC/balance_1.json"
+    },
+    {
+      "symbol": "VHC",
+      "sha256": "d4544494044b18eddfe00aee1237b529c614720df9d3ed6bc3133bab9f2c11da",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=VHC&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/VHC/balance_1.json"
+    },
+    {
+      "symbol": "GMD",
+      "sha256": "1fe75f6dc63247eb183fc68fcd5df785299d17c0ed93820122e4012ccf9812f2",
+      "url": "https://apiweb.cafef.vn/api/v2/BCTC/GetReportCDKT?symbol=GMD&pageIndex=1&pageSize=50&TypeTime=NAM&reportType=ALL",
+      "path": "Hoc_Sau/data/public_financials_2026-11-05/raw/cafef/GMD/balance_1.json"
     }
   ],
   "artifacts": [
@@ -43,10 +85,10 @@
       "source_code": "VNDIRECT",
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
-      "sha256": "bb1f63a8a789eb948f39649bc950cbf2f6361860456fc7dae17cdc197bb0254c",
-      "path": "data/market_raw/20261108T024848Z/vndirect/prices_FPT.json",
+      "sha256": "54461c137ed14ccc92beac8d06b1cba68261e60d8e43a3d7f7c1ae98e059b0e2",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_FPT.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:FPT~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
-      "collected_at": "2026-11-08T02:48:49.808Z",
+      "collected_at": "2026-11-29T16:24:59.090Z",
       "symbol": "FPT",
       "dataset": "PRICES",
       "note": "Public market-data API; raw bytes stored locally"
@@ -56,9 +98,9 @@
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
       "sha256": "39fd8a36397af50560349ed4753270e0021eaac54ff6e0abbe14d78aac51b866",
-      "path": "data/market_raw/20261108T024848Z/vndirect/shares_FPT.json",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_FPT.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:FPT~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
-      "collected_at": "2026-11-08T02:48:50.293Z",
+      "collected_at": "2026-11-29T16:24:59.623Z",
       "symbol": "FPT",
       "dataset": "SHARES",
       "note": "Public market-data API; raw bytes stored locally"
@@ -68,9 +110,9 @@
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
       "sha256": "61ea0042c0dd1fb25f8b24ff0e77b0c9b7c60fcc4af12fa081288ebc559c980f",
-      "path": "data/market_raw/20261108T024848Z/vndirect/prices_HPG.json",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_HPG.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:HPG~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
-      "collected_at": "2026-11-08T02:49:25.341Z",
+      "collected_at": "2026-11-29T16:25:34.147Z",
       "symbol": "HPG",
       "dataset": "PRICES",
       "note": "Public market-data API; raw bytes stored locally"
@@ -80,9 +122,9 @@
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
       "sha256": "1aa22e47cf52f6ecacb35e419c4d0fd0fc6a879233b3a650222b3dd9846defe1",
-      "path": "data/market_raw/20261108T024848Z/vndirect/shares_HPG.json",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_HPG.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:HPG~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
-      "collected_at": "2026-11-08T02:49:25.831Z",
+      "collected_at": "2026-11-29T16:25:34.630Z",
       "symbol": "HPG",
       "dataset": "SHARES",
       "note": "Public market-data API; raw bytes stored locally"
@@ -91,10 +133,10 @@
       "source_code": "VNDIRECT",
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
-      "sha256": "0c480f29773a6bcdf491f81f1853fc2d1489f9eb0bcb216fb3a66c99c14873b4",
-      "path": "data/market_raw/20261108T024848Z/vndirect/prices_VNM.json",
+      "sha256": "f4ccb987ef1fa64e5c21d2e27741e255925dccdd9ede5d2d116f15861a8a6872",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_VNM.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:VNM~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
-      "collected_at": "2026-11-08T02:50:03.831Z",
+      "collected_at": "2026-11-29T16:26:09.234Z",
       "symbol": "VNM",
       "dataset": "PRICES",
       "note": "Public market-data API; raw bytes stored locally"
@@ -104,30 +146,198 @@
       "source_name": "VNDirect finfo API",
       "kind": "JSON",
       "sha256": "f675da8be8d6e28cf2608626a81aff1b90d38660e15c55d0644cf7be9d5398bc",
-      "path": "data/market_raw/20261108T024848Z/vndirect/shares_VNM.json",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_VNM.json",
       "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:VNM~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
-      "collected_at": "2026-11-08T02:50:04.299Z",
+      "collected_at": "2026-11-29T16:26:09.701Z",
       "symbol": "VNM",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "82c07d1bfa7c3427b439a1a8e854e38305601e2afa21c6751c872652c4968e0c",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_MWG.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:MWG~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:26:42.437Z",
+      "symbol": "MWG",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "4d77e25ece16d1d03cfefbb93f9f79fcd680e2cedc13179b15dd9f2f8a302963",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_MWG.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:MWG~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:26:42.899Z",
+      "symbol": "MWG",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "c9c1f78597d915765a5b198988f8767bff20ceafa5f22b14da48ad552ff20b4a",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_PNJ.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:PNJ~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:27:17.670Z",
+      "symbol": "PNJ",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "3d4f2ccc60cfc00934016a0f2575bb6ff65818e73bdf84da4ae984381b668278",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_PNJ.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:PNJ~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:27:18.152Z",
+      "symbol": "PNJ",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "b4976211c5d084a68cac77b02fdd3fc19988bddc1210fa95655fc626c0d0d579",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_REE.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:REE~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:27:52.522Z",
+      "symbol": "REE",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "c71a0019351346aa696830b109d872e33c53b80726634be37c33ce31095e3701",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_REE.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:REE~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:27:52.992Z",
+      "symbol": "REE",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "1c98b3e4191aab63d669c5d6e79cca91faf18ced8c2d77d9688418db707d14dd",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_GAS.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:GAS~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:28:26.228Z",
+      "symbol": "GAS",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "988f4fc8d52005b0934c5138c93ee85346cc410c9abd7a4c2ae36da111cb9621",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_GAS.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:GAS~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:28:26.704Z",
+      "symbol": "GAS",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "a4edb922e1b115bfc0af69a28e2da17c331e73e4d0dbbdea65c48bb6251d4a8f",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_DGC.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:DGC~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:29:01.518Z",
+      "symbol": "DGC",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "3423f1336d7f6a08a0071b5a4dba89f3af0f70655fa7fff598f8a9985b98887b",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_DGC.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:DGC~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:29:02.081Z",
+      "symbol": "DGC",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "d9df246d7c50f9b2b55aab2a05347655a6593e0ec45867b5a155e57e17996fef",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_VHC.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:VHC~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:29:35.053Z",
+      "symbol": "VHC",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "6b1a9708688c34fef025453dd9080f220cad9f8eb964cea1272f51f81f4192c9",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_VHC.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:VHC~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:29:35.538Z",
+      "symbol": "VHC",
+      "dataset": "SHARES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "5fba444d2841ee8111aaceda398f4fe1df0e6c5fa236d875676274d27a321a6a",
+      "path": "data/market_raw/20261129T162458Z/vndirect/prices_GMD.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:GMD~date:gte:2022-01-01~date:lte:2025-12-31&size=2000&page=1",
+      "collected_at": "2026-11-29T16:30:09.089Z",
+      "symbol": "GMD",
+      "dataset": "PRICES",
+      "note": "Public market-data API; raw bytes stored locally"
+    },
+    {
+      "source_code": "VNDIRECT",
+      "source_name": "VNDirect finfo API",
+      "kind": "JSON",
+      "sha256": "008c46ce85456fa45ed406f4b2e421a41e97a63e3f5bf67c0d906de07d7b94d4",
+      "path": "data/market_raw/20261129T162458Z/vndirect/shares_GMD.json",
+      "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:GMD~itemCode:51004&sort=reportDate:desc&size=100&fields=code,itemCode,reportDate,value",
+      "collected_at": "2026-11-29T16:30:09.826Z",
+      "symbol": "GMD",
       "dataset": "SHARES",
       "note": "Public market-data API; raw bytes stored locally"
     }
   ],
   "files": {
     "daily_prices.csv": {
-      "sha256": "1c479af5d0d1016df4cebbb9ab8286532ef31046591a9eb43dab96ec2e86deeb",
-      "rows": 2991
+      "sha256": "12b15bdd85ad23eb5f4c1d0e5e60dd3a62089d683611c8f5d7bb25f3baf23e31",
+      "rows": 9970
     },
     "share_counts.csv": {
-      "sha256": "44e30caad78a14f0f745a37ed53ffab70515fc4174072a38ba007bd19b165968",
-      "rows": 39
+      "sha256": "0d2f4686a7e7ca69954266988060f5b6c57bf69c5660540bc00a2192e7a3214b",
+      "rows": 130
     },
     "capital_facts.csv": {
-      "sha256": "336bee55aa8267ab889f9757d45131f0d7df139363f0b4403bce04a4f7e8776c",
-      "rows": 36
+      "sha256": "0505147122ce98c732243fbd604dd99726b4214bf6a10685d3120e89d3306d22",
+      "rows": 120
     },
     "price_corrections.csv": {
-      "sha256": "6d61885d956c32fd84f317d33ee3388e8011a203cf3308e393d48a6717ab8ecf",
-      "rows": 6
+      "sha256": "6f04ed3e99d1bfbd0c7759631417e626d647af12381c2730e2b00fb487ec9944",
+      "rows": 10
     }
   }
 }

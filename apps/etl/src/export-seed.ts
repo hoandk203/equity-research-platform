@@ -87,6 +87,7 @@ END;
     `  SELECT COUNT(*) INTO n FROM v_price_corrections; expect('price corrections', n, ${corrRows});`,
     `  SELECT COUNT(*) INTO n FROM v_share_counts; expect('share counts', n, ${ds.shares.length});`,
     `  SELECT COUNT(*) INTO n FROM v_share_counts WHERE reconciliation_status = 'MATCHED_BS'; expect('year-end shares matched to balance sheet', n, ${ds.shares.filter((s) => s.bs_check === 'MATCHED_BS').length});`,
+    `  SELECT COUNT(*) INTO n FROM v_share_counts WHERE reconciliation_status = 'CORRECTED_BS'; expect('year-end shares corrected to balance sheet', n, ${ds.shares.filter((s) => s.bs_check === 'CORRECTED_BS').length});`,
     `  SELECT COUNT(*) INTO n FROM v_capital_facts; expect('capital facts', n, ${ds.capital.length});`,
     `  SELECT COUNT(*) INTO n FROM v_capital_facts WHERE is_corrected = 1; expect('capital corrections', n, ${ds.capital.filter((c) => c.comparison === 'CORRECTED').length});`,
   ];

@@ -181,17 +181,19 @@ describe(`common behaviour (${process.env['ORACLE_SCHEMA']})`, () => {
   });
 });
 
-(MAIN ? describe : describe.skip)('verified pilot data (ERP_DESIGN_V1)', () => {
-  it('has 3 companies with report sets 2022–2025', async () => {
+const ALL_SYMBOLS = ['DGC', 'FPT', 'GAS', 'GMD', 'HPG', 'MWG', 'PNJ', 'REE', 'VHC', 'VNM'];
+
+(MAIN ? describe : describe.skip)('verified data (ERP_DESIGN_V1)', () => {
+  it('has 10 companies with report sets 2022–2025', async () => {
     const all = (await request(http).get('/api/companies').expect(200)).body as CompanySummary[];
-    expect(all.map((c) => c.symbol)).toEqual(['FPT', 'HPG', 'VNM']);
+    expect(all.map((c) => c.symbol).sort()).toEqual(ALL_SYMBOLS);
     for (const c of all) expect(c.years).toEqual([2022, 2023, 2024, 2025]);
   });
 
-  it('returns 132 verified report lines with exactly 9 issuer corrections', async () => {
+  it('returns 440 verified report lines with exactly 14 issuer corrections', async () => {
     let lines = 0;
     let corrected = 0;
-    for (const symbol of ['FPT', 'HPG', 'VNM']) {
+    for (const symbol of ALL_SYMBOLS) {
       for (const year of [2022, 2023, 2024, 2025]) {
         const r = (await request(http).get(`/api/companies/${symbol}/reports`).query({ year }).expect(200)).body as ReportLinesResponse;
         expect(r.reportSet).toMatchObject({ acceptanceStatus: 'VERIFIED', publicationStatus: 'UNKNOWN', scope: 'CONSOLIDATED' });
@@ -209,8 +211,8 @@ describe(`common behaviour (${process.env['ORACLE_SCHEMA']})`, () => {
         }
       }
     }
-    expect(lines).toBe(132);
-    expect(corrected).toBe(9);
+    expect(lines).toBe(440);
+    expect(corrected).toBe(14);
   });
 
   it('shows the audited VNM 2025 total assets correction exactly (no float rounding)', async () => {
@@ -247,7 +249,14 @@ describe(`common behaviour (${process.env['ORACLE_SCHEMA']})`, () => {
       year: 2024,
       conditions: [{ metric: 'NET_MARGIN', op: '>=', value: 0.1 }, { metric: 'CURRENT_RATIO', op: '>=', value: 1.0 }],
     }).expect(200)).body as ScreeningResponse;
-    expect(res.rows.map((r) => [r.symbol, r.overallStatus])).toEqual([['FPT', 'PASS'], ['VNM', 'PASS'], ['HPG', 'FAIL']]);
+    const got = res.rows.map((r) => [r.symbol, r.overallStatus]);
+    expect(got).toHaveLength(10);
+    expect(got.filter(([s]) => ['FPT', 'HPG', 'VNM'].includes(s))).toEqual([['FPT', 'PASS'], ['VNM', 'PASS'], ['HPG', 'FAIL']]);
+    const rank = { PASS: 1, UNKNOWN: 2, FAIL: 3 } as Record<string, number>;
+    for (let i = 1; i < got.length; i++) {
+      const [a, b] = [got[i - 1], got[i]];
+      expect(rank[a[1]] < rank[b[1]] || (rank[a[1]] === rank[b[1]] && a[0] < b[0])).toBe(true);
+    }
     const hpg = res.rows.find((r) => r.symbol === 'HPG');
     expect(hpg?.conditions[0]).toMatchObject({ metric: 'NET_MARGIN', conditionStatus: 'FAIL', displayValue: 8.66, unit: 'PERCENT' });
   });
